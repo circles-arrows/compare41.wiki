@@ -1,28 +1,14 @@
-# [Compare41](https://circlesarrows.com)
-**[Compare41](https://circlesarrows.com)** is an application that compares two Neo4j graphs, presents the differences in both the model and data, and lets you select sub-graphs to synchronize. This cutting-edge tool offers a range of essential features to improve productivity of developers and database administrators.
+# Glossary
 
-# Features
-### For Companies
-**Improved Data Integrity and Forensics**: With the ability to compare and analyze databases, identifying inconsistencies and discrepancies enables companies to make informed decisions and maintain accurate information. The sync feature then gives you the power to restore data integrity.
-
-**Confidence**: Whether you are deploying to production or in the development stage, you can ensure the data is as expected, while also proactively catching previously unseen issues and preventing data corruption in your production environment.
-
-**Enhanced Productivity**: Companies can benefit from increased productivity as the app automates complex tasks such as data migration, synchronization, and production deployment, reducing manual efforts and potential errors.
-#
-### For Developers
-**Productivity**: With the ability to synchronize your database to a known state before running your code and then comparing the differences after it changed data, you can verify the changes were as expected.
-
-**Release With Confidence**: The app empowers developers to preview changes and assess their impact before deploying to the production environment, minimizing the risk of errors and maintaining a stable system.
-
-**Deployment Scripts**: Manually added some data to your development database during the sprint? Easily check what was added and let Compare41 make the sync scripts for your deployment.
-
-**Deep Synchronization**: Need to copy a complete sub graph to replicate an issue? Besides synchronizing whole entities, you can select a node and select which related sub graph to synchronize.
-#
-### For Database Administrators
-**Forensics and Investigation**: Effortlessly compare your production database with a backup and identify data changes, discrepancies and potential issues.
-
-**Data Recovery**: Restore only the relevant sub graph of your backup but keep the changes made to production data after your backup was made.
-
-**Data Migration**: The app streamlines the data migration process, making it straightforward for administrators to transfer data between databases seamlessly.
-
-**Data-preparation**: Do fine-graded fixes of your data in isolation and sync this fixed data to your production database in a controlled way.
+* **Default Key** - a **key** that is automatically set by Compare41 on each **entity** in the two databases that contains that **key**.
+* **Entity** - a **node-type** or **relationship-type** in a graph database.
+* **Item** - instance / occurrence of an **entity** in a database. I.e. **entity** “person”, **items**: ‘person A’, ‘person B’, ‘person C’. 
+* **Key** - a **property** or collection of properties **(composite key**) that uniquely identify an **entity**. I.e. the properties: first name + last name + date-of-birth, uniquely identify a person.
+* **Labels** - attributes that group similar nodes together. One or more **labels** identify a **node-type**. I.e. a label “person” is used on all nodes representing “persons’. A **relationship-type** is identified by a single **label**. 
+* **Nodes** - the main entities or objects in a graph database. 
+**Node-type** - a set of similar **nodes** in a graph database. I.e. (persons); (locations); (transactions). 
+* **Property** - a named attribute of a **node-type** or **relationship-type.** I.e. “last name” and “address” are properties of the node-type “person”.
+* **Project** - the (stored) set-up, definition and detailed configuration of a comparison between 2 databases in Compare41.
+* **Mapping** - they way how **entities** and their **properties** in one database are linked for comparison to similar **entities** and **properties** in the other database that you want to compare with in Compare41.
+* **Relationships** - the connections between **nodes**. Sometimes they are referred to as edges or links. I.e. “person A” [works-at] “location Amsterdam”. 
+**Relationship-type** - a set of similar **relationships** between **node-types** in a graph database. I.e. (person) [:works_at] (location); (person) [:executed] (transaction) 
