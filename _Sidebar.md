@@ -1,4 +1,4 @@
 ### Compare41
 * [Introduction](../wiki)
-* [Glossary](../wiki/Glossary)
+* [Glossary](./Glossary)
 * [Getting Started](./getting-started)
