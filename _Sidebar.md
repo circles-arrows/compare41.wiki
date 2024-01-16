@@ -2,7 +2,7 @@
 * [Introduction](../wiki)
 * [Glossary](./Glossary)
 * [Getting Started](./Getting-Started)
-* [User Manual](./User-Manual)
+* User Manual
   * [Projects](./User-Manual#projects)
     * [Projects Settings](./User-Manual#projects-settings)
     * [Projects Management](./User-Manual#projects-management)
