@@ -4,7 +4,7 @@
 * [Getting Started](./Getting-Started)
 * [User Manual](./User-Manual)
   * [Projects](./User-Manual#projects)
-  * [Projects Management](./User-Manua#projects-management)
+  * [Projects Management](./User-Manual#projects-management)
   * [Profile Menu](./User-Manual#profile-menu)
 * [Mapping](./Mapping)
   * [Default Keys](./#)
