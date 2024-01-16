@@ -1,13 +1,11 @@
-# Compare
-
 The **Compare** tab presents the results of comparing both databases.
 
-## Results
+# Results
 
 The compare results are displayed on the statistics panel.
 Expand the dropdown to change the entity-type (either nodes or relationships) for which you want to view the compare results.
 
-### Adding Entities to Sync
+## Adding Entities to Sync
 
 Select the entity for which you want to sync its **items** in the database, from the **Statistics Panel**. Right-click and then select **Add to Sync**. All the items of that **entity** in the database are now added to the **Sync queue**.
 
@@ -17,7 +15,7 @@ To learn more about sync options, see [Sync Options](#).
 
 You can also add individual items to sync. See [Adding items to sync](#).
 
-## Items
+# Items
 
 The **Items** panel displays the items of the selected **entity** in the statistics panel.
 
@@ -27,13 +25,13 @@ To add individual items in the sync queue, select them in the [Items](#) panel, 
 
 Click the Sync Preview button to view the synchronization queue and then customize the subgraph to synchronize.
 
-## Item Properties
+# Item Properties
 
 The **Properties** panel displays the properties of the selected item.
 
 Click the **`[…]`** button to show the **Property Details** dialog.
 
-## Property Details
+# Property Details
 
 The Compare Details dialog displays the detailed property information of the selected property of 2 compared items in the database.
 
@@ -49,7 +47,7 @@ The **View As** dropdown menu is used to select a perspective or interpretation 
 
 _Default view type *_
 
-## Load Saved Selection
+# Load Saved Selection
 
 Load previously saved selection instead of adding items manually.
 
