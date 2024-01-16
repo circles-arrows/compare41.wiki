@@ -4,5 +4,5 @@
 
 
 <div align="center">
-  <h3>Next : <a href="../glossary">Glossary</a></h3>
+  <h3>Next : <a href="../wiki/glossary">Glossary</a></h3>
 </div>
