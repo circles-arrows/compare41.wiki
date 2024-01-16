@@ -25,6 +25,7 @@ The Point to Point connection exclusively links to the specified server IP and d
 > :memo: **Important:** When you're synchronizing a database with triggers and it's part of a cluster, it's crucial to select the specific database that functions as the leader within the cluster. Select the "Routing" option to ensure the synchronization process operates smoothly. This step is particularly important for maintaining consistency and proper functionality in a clustered database environment with triggers.
 
 &nbsp;
+
 ### Security Options
 
 #### Unsecured
@@ -50,6 +51,41 @@ Neo4j server credentials.
 
 &nbsp;
 > ℹ️  For more details, see Neo4j documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
+
+&nbsp;
+
+# Projects Management
+
+Manage projects by clicking on the three-dots icon besides each project.
+
+**Edit** projects by clicking on the Edit option in the context menu. This will take you back to the [project settings](User-Manual#project-settings).
+
+**Duplicate** projects by clicking on the Duplicate option in the context menu. The duplicated project will have the “duplicate” suffix.
+
+**Export** projects by clicking on the Export option in the context menu. Select a directory where you want to save a copy of the project, then click save.
+
+**Delete** projects by clicking on the Delete option in the context menu. Note that deleted projects are permanently removed.
+
+&nbsp;
+
+# Profile Menu
+To access the profile menu, click on the user icon on the bottom left.
+
+&nbsp;
+
+## License Details
+
+To check the account license details, click on the Info option in the profile menu.
+
+For more information about getting a license, see [Creating Account](./getting-started#creating-account).
+
+&nbsp;
+
+## Use Another License
+
+Clicking on the Use Another License option in the profile menu displays the login window.
+
+A dialog will show if the license entered is expired.
 
 &nbsp;
 
