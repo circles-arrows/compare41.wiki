@@ -17,6 +17,7 @@ Setup and restore the databases that you want to compare.
 
 ### Login using an account
 
+&nbsp;
 
 <div align="center">
   <h4><a href="./glossary">Glossary</a> : Previous
