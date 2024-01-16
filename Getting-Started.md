@@ -19,7 +19,7 @@ Setup and restore the databases that you want to compare.
 
 
 <div align="center">
-  <h4><a href="./getting-started">Getting Started</a> : Previous
+  <h4><a href="../wiki/glossary">Glossary</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
   Next : <a href="./user-manual">User Manual</a></h4>
 </div>
