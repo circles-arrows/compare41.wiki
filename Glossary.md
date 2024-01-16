@@ -1,5 +1,3 @@
-# Glossary 
-
 * **Default Key** - a **key** that is automatically set by Compare41 on each **entity** in the two databases that contains that **key**.
 * **Entity** - a **node-type** or **relationship-type** in a graph database.
 * **Item** - instance / occurrence of an **entity** in a database. I.e. **entity** “person”, **items**: ‘person A’, ‘person B’, ‘person C’. 
