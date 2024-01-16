@@ -1,3 +1,3 @@
 ### Compare41
 * [Introduction](../wiki)
-* [Glossary](../wiki/glossary)
+* [Glossary](../wiki/Glossary)
