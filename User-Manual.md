@@ -92,5 +92,5 @@ A dialog will show if the license entered is expired.
 <div align="center">
   <h4><a href="./getting-started">Getting Started</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./Projects-Management">Projects Management</a></h4>
+  Next : <a href="./mapping">Mapping</a></h4>
 </div>
