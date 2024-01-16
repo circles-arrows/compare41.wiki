@@ -13,6 +13,7 @@
 * **Relationships** - the connections between **nodes**. Sometimes they are referred to as edges or links. I.e. “person A” [works-at] “location Amsterdam”.  \
 **Relationship-type** - a set of similar **relationships** between **node-types** in a graph database. I.e. (person) [:works_at] (location); (person) [:executed] (transaction) 
 
+&nbsp;
 
 <div align="center">
   <h4><a href="../wiki">Introduction</a> : Previous
