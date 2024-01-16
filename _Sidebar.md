@@ -2,3 +2,4 @@
 * [Introduction](../wiki)
 * [Glossary](./Glossary)
 * [Getting Started](./Getting-Started)
+* [User Manual](./User-Manual)
