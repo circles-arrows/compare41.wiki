@@ -6,6 +6,7 @@ Opening Compare41 shows the project window dialog. Any existing projects will be
 
 **Load** button is used for loading an existing project that was saved, usually from another machine.
 
+&nbsp;
 ## Project Settings
 
 The Project Settings panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
