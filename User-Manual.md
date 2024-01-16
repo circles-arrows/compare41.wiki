@@ -1,0 +1,55 @@
+# Projects
+
+Opening Compare41 shows the project window dialog. Any existing projects will be displayed under recent projects.
+
+**New** button is used for creating a new comparison project. See [Project Settings](#).
+
+**Load** button is used for loading an existing project that was saved, usually from another machine.
+
+## Project Settings
+
+The Project Settings panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
+
+### Routing Options
+
+Routing Options refers to the ways in which queries and transactions can be distributed across a Neo4j cluster.
+
+#### Routing
+The Routing connection is used when the database server operates within a cluster environment. Instead of directly connecting to the server specified by the given IP, it may route to any member within the cluster.
+
+#### Point To Point
+The Point to Point connection exclusively links to the specified server IP and does not route to any other destination. All queries conducted through this protocol are directed solely to this particular machine, encompassing both read and write queries.
+
+> :memo: **Important:** When you're synchronizing a database with triggers and it's part of a cluster, it's crucial to select the specific database that functions as the leader within the cluster. Select the "Routing" option to ensure the synchronization process operates smoothly. This step is particularly important for maintaining consistency and proper functionality in a clustered database environment with triggers.
+
+### Security Options
+
+#### Unsecured
+This option uses an unencrypted connection.
+
+#### Secured
+This option enables encryption with a full certificate check.
+
+#### SelfSigned
+This option allows encryption without performing a certificate check, catering specifically to the use of self-signed certificates.
+
+### Hostname and Port
+Hostname and port number targeting the entry point to the Neo4j service.
+
+### Physical Hostnames (Optional)
+Additionally, you have the option to provide a list of IP addresses for routing if the initial connection cannot be established using the provided hostname. Use a colon (“:”) to include a port number, and separate each IP address with a comma.
+
+### Username and Password
+Neo4j server credentials.
+
+&nbsp;
+
+> ℹ️  For more details, see Neo4j documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
+
+&nbsp;
+
+<div align="center">
+  <h4><a href="./getting-started">Getting Started</a> : Previous
+  &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
+  Next : <a href="./mapping">Mapping</a></h4>
+</div>
