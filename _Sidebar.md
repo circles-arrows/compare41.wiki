@@ -1,8 +1,8 @@
 ### Compare41
 * [Introduction](../wiki)
 * [Glossary](./Glossary)
-* [Getting Started](./Getting-Started)
-* User Manual
+* [Getting Started](./User-Manual)
+* [User Manual](./Getting-Started)
   * [Projects](./User-Manual#projects)
     * [Projects Settings](./User-Manual#projects-settings)
     * [Projects Management](./User-Manual#projects-management)
