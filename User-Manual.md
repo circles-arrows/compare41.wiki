@@ -43,7 +43,6 @@ Additionally, you have the option to provide a list of IP addresses for routing 
 Neo4j server credentials.
 
 &nbsp;
-
 > ℹ️  For more details, see Neo4j documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
 
 &nbsp;
