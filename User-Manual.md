@@ -10,6 +10,7 @@ Opening Compare41 shows the project window dialog. Any existing projects will be
 
 The Project Settings panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
 
+&nbsp;
 ### Routing Options
 
 Routing Options refers to the ways in which queries and transactions can be distributed across a Neo4j cluster.
@@ -22,6 +23,7 @@ The Point to Point connection exclusively links to the specified server IP and d
 
 > :memo: **Important:** When you're synchronizing a database with triggers and it's part of a cluster, it's crucial to select the specific database that functions as the leader within the cluster. Select the "Routing" option to ensure the synchronization process operates smoothly. This step is particularly important for maintaining consistency and proper functionality in a clustered database environment with triggers.
 
+&nbsp;
 ### Security Options
 
 #### Unsecured
@@ -33,12 +35,15 @@ This option enables encryption with a full certificate check.
 #### SelfSigned
 This option allows encryption without performing a certificate check, catering specifically to the use of self-signed certificates.
 
+&nbsp;
 ### Hostname and Port
 Hostname and port number targeting the entry point to the Neo4j service.
 
+&nbsp;
 ### Physical Hostnames (Optional)
 Additionally, you have the option to provide a list of IP addresses for routing if the initial connection cannot be established using the provided hostname. Use a colon (“:”) to include a port number, and separate each IP address with a comma.
 
+&nbsp;
 ### Username and Password
 Neo4j server credentials.
 
