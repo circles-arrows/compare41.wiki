@@ -54,7 +54,7 @@ Neo4j server credentials.
 
 &nbsp;
 
-# Projects Management
+## Projects Management
 
 Manage projects by clicking on the three-dots icon besides each project.
 
@@ -68,12 +68,12 @@ Manage projects by clicking on the three-dots icon besides each project.
 
 &nbsp;
 
-# Profile Menu
+## Profile Menu
 To access the profile menu, click on the user icon on the bottom left.
 
 &nbsp;
 
-## License Details
+### License Details
 
 To check the account license details, click on the Info option in the profile menu.
 
@@ -81,7 +81,7 @@ For more information about getting a license, see [Creating Account](./getting-s
 
 &nbsp;
 
-## Use Another License
+### Use Another License
 
 Clicking on the Use Another License option in the profile menu displays the login window.
 
