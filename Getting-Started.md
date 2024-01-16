@@ -16,3 +16,10 @@ Setup and restore the databases that you want to compare.
 ### Install Compare41
 
 ### Login using an account
+
+
+<div align="center">
+  <h4><a href="./getting-started">Getting Started</a> : Previous
+  &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
+  Next : <a href="./user-manual">User Manual</a></h4>
+</div>
