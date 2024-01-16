@@ -1,13 +1,11 @@
-# Mapping
-
 The **Mapping** tab defines how **entities** and their **properties** are mapped between the two databases you want to compare.
 
-## Default Keys
+# Default Keys
 The **Default** Keys panel is for setting up default key fields of the node types and relationship types.
 
 In the given model, every node type has a **"uuid"** field, serving as the identifier. Instead of specifying keys for each node type individually, you can establish a default key field in the **Default Keys** panel.
 
-## Exclude Labels
+# Exclude Labels
 
 The **Exclude Label** panel is for ignoring labels for mapping and comparison. When a label is excluded is it not used to differentiate one entity (type) from another.
 &nbsp;
@@ -20,7 +18,7 @@ Default labels such as _Bloom_Perspective_, _FunctionalId_ and _RefractorVersion
 
 To learn more about excluding labels, see [Excluding Labels](#).
 
-## Entity Mapping
+# Entity Mapping
 
 **Entity** panel is for mapping out node- and relationship-types between the two databases. The panel shows which **entities** are ‘Mapped’, ‘Partially mapped’ or ‘Unmapped’.
 
@@ -30,7 +28,7 @@ Sort and filter results with the **Sort/Filter** dropdown.
 
 Filter **entities** by status or filter by name using the **Search** text field.
 
-### Key Missing
+## Key Missing
 
 An icon of a key might show up next to the status of an **entity**. This is common when first-time setting up the mapping of **entities**.
 
@@ -40,9 +38,9 @@ _**Note**: To learn about adding keys, see [Keys](#)._
 
 If keys are set properly for all **entities** that are in scope of your compare, there should no longer be missing key icons visible.
 
-### Entity Status
+## Entity Status
 
-#### Mapped Entities
+### Mapped Entities
 
 Mapped Entities are the **entities** that have identical **labels** and **properties** detected in both databases.
 
@@ -52,7 +50,7 @@ Unmapping a Mapped **entity** will result in two Unmapped **entities** in the le
 
 You can also unmap each [property](#) of an **entity** individually and it will result in the **entity** being [Partially Mapped](#).
 
-#### Unmapped Entities
+### Unmapped Entities
 
 Unmapped Entities are entities that have no **label-** and/or **property-** matches and only exist on the left or right-side of the entity panel.
 
@@ -65,7 +63,7 @@ In the mapping dialog, choose the **entities** you wish to map from the dropdown
 The entity will now be marked as either [Mapped](#) or [Partially Mapped](#).
 You can also press **Enter** after selecting two Unmapped **entities** to automatically map them without showing the dialog.
 
-#### Partially Mapped Entities
+### Partially Mapped Entities
 
 An item is Partially Mapped if one or more of its **properties** is unmapped.
 
@@ -82,7 +80,7 @@ Also, the **entity** selected in the Entity panel will now be **Mapped** if none
 
 The **Compare** button starts the compare process and will open the compare tab to show the comparison results.
 
-## Entity Properties
+# Entity Properties
 
 The **Properties** panel shows the properties of the selected **entity** (node-type or relationship-type) in the entity panel.
 
