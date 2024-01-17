@@ -1,11 +1,16 @@
 ## Creating Account
 
-[Register](https://www.circlesarrows.com/signup) an account using our website.
+### [Register](https://www.circlesarrows.com/signup) an account using our website.
 
-[Purchase](https://www.circlesarrows.com/purchase) a plan.
+![image40](https://github.com/circles-arrows/compare41/assets/121929116/857581e7-d043-4ad0-8e66-ea5906159f9e)
 
-[Download](https://www.circlesarrows.com/download) the installer.
+### [Purchase](https://www.circlesarrows.com/purchase) a plan.
 
+![image66](https://github.com/circles-arrows/compare41/assets/121929116/7cb282db-2d7c-496e-9338-da5122ee4665)
+
+### [Download](https://www.circlesarrows.com/download) the installer.
+
+![image32](https://github.com/circles-arrows/compare41/assets/121929116/c4d3f998-347c-4224-b7ef-aad7667256ac)
 
 ## Installation
 
