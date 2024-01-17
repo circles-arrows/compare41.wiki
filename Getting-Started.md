@@ -13,9 +13,9 @@ Setup and restore the databases that you want to compare.
 
 > ℹ️ **Note:** If you are using Neo4j, you need to install the APOC plugin. See [APOC Installation](https://neo4j.com/docs/apoc/current/installation/).
 
-#### Install Compare41
+### Install Compare41
 
-#### Login using an account
+### Login using an account
 
 &nbsp;
 
