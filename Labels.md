@@ -33,5 +33,5 @@ Exclude a label that ends with **`ter`**, you can use **`*ter`**.
 <div align="center">
   <h4><a href="./Additional-Topics#keys">Keys</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./Dynamic-Static-Properties">Dynamic/Static Properties</a></h4>
+  Next : <a href="./Dynamic-&-Static-Properties">Dynamic/Static Properties</a></h4>
 </div>
