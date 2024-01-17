@@ -12,9 +12,9 @@ Select the entity for which you want to sync its **items** in the database, from
 
 In the **Add to Queue** dialog, you can select the options used during the sync.
 
-To learn more about sync options, see [Sync Options](#).
+> ℹ️ To learn more about sync options, see [Sync Options](./Sync-Options).
 
-You can also add individual items to sync. See [Adding items to sync](#).
+You can also add individual items to sync. See [Adding items to sync](#adding-items-to-sync).
 
 ## Items
 
@@ -136,7 +136,7 @@ Load previously saved selection instead of adding items manually.
 
 Click the dropdown button beside the **Sync Preview** button, and click **Load saved selection**.
 
-_**Note:** For information on how to save selections, see [Save Selection](#)._
+> ℹ️ **Note:** For information on how to save selections, see [Save Selection](./Sync#save-selection).
 
 Select a saved selection to load. You will then automatically be taken to the **Sync** tab.
 
