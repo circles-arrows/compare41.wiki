@@ -18,3 +18,8 @@
     * [Item Properties](./Compare#item-properties)
     * [Property Details](./Compare#property-details)
     * [Load Save Selection](./Compare#load-saved-selection)
+  * [Sync](./Sync)
+    * [Items to Sync](./Sync#items-to-sync)
+    * [Save Selection](./Sync#save-selection)
+    * [Generate Preview](./Sync#generate-preview)
+    * [Sync Issues](./Sync#sync-issues)
