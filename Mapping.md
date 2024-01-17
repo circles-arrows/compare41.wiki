@@ -90,7 +90,7 @@ Filter the results using the filter dropdown.
 
 Find a specific **entity** by entering its name in the **Search** field.
 
-Click the gear icon if you wish to change the default **Property Mode**.
+Click the ⚙️ icon if you wish to change the default **Property Mode**.
 
 > ℹ️ To learn more about property mode, see [Dynamic/Static Properties](./Dynamic-&-Static-Properties).
 
