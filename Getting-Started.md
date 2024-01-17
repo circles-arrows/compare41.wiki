@@ -12,6 +12,8 @@
 
 ![image32](https://github.com/circles-arrows/compare41/assets/121929116/c4d3f998-347c-4224-b7ef-aad7667256ac)
 
+&nbsp;
+
 ## Installation
 
 Setup and restore the databases that you want to compare.
