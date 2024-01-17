@@ -20,7 +20,7 @@ Setup and restore the databases that you want to compare.
 &nbsp;
 
 <div align="center">
-  <h4><a href="./glossary">Glossary</a> : Previous
+  <h4><a href="./Glossary">Glossary</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./user-manual">User Manual</a></h4>
+  Next : <a href="./User-Manual">User Manual</a></h4>
 </div>
