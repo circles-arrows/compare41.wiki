@@ -2,6 +2,8 @@
 
 Opening Compare41 shows the project window dialog. Any existing projects will be displayed under recent projects.
 
+![image11](https://github.com/circles-arrows/compare41/assets/121929116/ba93fb57-775c-4c88-be55-a024949f0b4c)
+
 **New** button is used for creating a new comparison project. See [Project Settings](#project-settings).
 
 **Load** button is used for loading an existing project that was saved, usually from another machine.
@@ -10,6 +12,8 @@ Opening Compare41 shows the project window dialog. Any existing projects will be
 ## Project Settings
 
 The Project Settings panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
+
+![image31](https://github.com/circles-arrows/compare41/assets/121929116/6ee7e376-d5dc-4bcd-b153-11757a99b9ed)
 
 &nbsp;
 ### Routing Options
@@ -58,6 +62,8 @@ Neo4j server credentials.
 
 Manage projects by clicking on the three-dots icon besides each project.
 
+![image69](https://github.com/circles-arrows/compare41/assets/121929116/02cb3104-c9b9-4e19-822d-42a6c20ab19b)
+
 **Edit** projects by clicking on the Edit option in the context menu. This will take you back to the [project settings](#project-settings).
 
 **Duplicate** projects by clicking on the Duplicate option in the context menu. The duplicated project will have the “duplicate” suffix.
@@ -69,7 +75,10 @@ Manage projects by clicking on the three-dots icon besides each project.
 &nbsp;
 
 ## Profile Menu
+
 To access the profile menu, click on the user icon on the bottom left.
+
+![image21](https://github.com/circles-arrows/compare41/assets/121929116/9c4e9cb5-56be-4a4f-b564-409b33274e53)
 
 &nbsp;
 
@@ -77,6 +86,9 @@ To access the profile menu, click on the user icon on the bottom left.
 
 To check the account license details, click on the Info option in the profile menu.
 
+![image65](https://github.com/circles-arrows/compare41/assets/121929116/b60324c1-b8e4-4fcb-bac7-c62fe3aa52b9)
+
+&nbsp;
 > ℹ️  For more information about getting a license, see [Creating Account](./getting-started#creating-account).
 
 &nbsp;
@@ -85,7 +97,11 @@ To check the account license details, click on the Info option in the profile me
 
 Clicking on the Use Another License option in the profile menu displays the login window.
 
+![image71](https://github.com/circles-arrows/compare41/assets/121929116/68bd89be-734a-4731-8a04-b41d3842fc68)
+
 A dialog will show if the license entered is expired.
+
+![image20](https://github.com/circles-arrows/compare41/assets/121929116/edb79339-71cc-4590-9114-118903b562c7)
 
 &nbsp;
 <div align="center">
