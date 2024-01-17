@@ -3,6 +3,7 @@ The **Compare** tab presents the results of comparing both databases.
 ## Results
 
 The compare results are displayed on the statistics panel.
+
 Expand the dropdown to change the entity-type (either nodes or relationships) for which you want to view the compare results.
 
 ### Adding Entities to Sync
@@ -19,11 +20,11 @@ You can also add individual items to sync. See [Adding items to sync](#).
 
 The **Items** panel displays the items of the selected **entity** in the statistics panel.
 
-#### Adding Items to Sync
+### Adding Items to Sync
 
 To add individual items in the sync queue, select them in the [Items](#) panel, right-click, and select **Add to Sync**.
 
-Click the Sync Preview button to view the synchronization queue and then customize the subgraph to synchronize.
+Click the **Sync Preview** button to view the synchronization queue and then customize the subgraph to synchronize.
 
 ## Item Properties
 
@@ -33,7 +34,7 @@ Click the **`[…]`** button to show the **Property Details** dialog.
 
 ## Property Details
 
-The Compare Details dialog displays the detailed property information of the selected property of 2 compared items in the database.
+The **Compare Details** dialog displays the detailed **property** information of the selected property of 2 compared items in the database.
 
 **Name** displays the name of the **property**.
 
@@ -41,9 +42,92 @@ The Compare Details dialog displays the detailed property information of the sel
 
 The **View As** dropdown menu is used to select a perspective or interpretation of the data.
 
-**Data Types with multiple interpretations**
+&nbsp;
 
-/Table
+**Data Types with multiple interpretations**
+ 
+<table>
+    <thead>
+        <tr>
+            <th>Property Type</th>
+            <th>Can be Viewed As</th>
+            <th>Remarks</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=3>Long</td>
+            <td>String *</td>
+            <td></td>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>DateTime</td>
+            <td>Milliseconds elapsed since 1970</td>
+        </tr> 
+        <tr></tr>       
+        <tr>
+            <td rowspan=5>String</td>
+            <td>String *</td>
+            <td></td>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>Json</td>
+            <td>Adds Json formatting and indentation</td>           
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>Base64</td>
+            <td>ByteArray after Base64 decode</td>            
+        </tr>
+        <tr></tr>
+        <tr>
+            <td rowspan=3>Map</td>
+            <td>Json *</td>
+            <td></td>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>String *</td>
+            <td></td>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td rowspan=11>ByteArray</td>
+            <td>HexDump *</td>
+            <td></td>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>ASCII</td>
+            <td>String after encoding was applied</td>            
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>UTF8</td>
+            <td>String after encoding was applied</td>           
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>UTF16</td>
+            <td>String after encoding was applied</td>           
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>UTF32</td>
+            <td>String after encoding was applied</td>           
+        </tr>
+        <tr></tr>
+        <tr>
+            <td>Compressed</td>
+            <td>String after zlib decompression</td>           
+        </tr>
+    </tbody>
+</table>
+
+
+
 
 _Default view type *_
 
