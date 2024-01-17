@@ -43,7 +43,7 @@ For example, we want to have **default keys** for **entities** that have the 2 p
 
 ![image8](https://github.com/circles-arrows/compare41/assets/121929116/024f8872-4b56-4e59-96f6-6c1818d6e06d)
 
-By removing the **`‘title’`** from the **Default Keys** list, the composite **`title+released`** default key will take effect.
+By removing the **`title`** from the **Default Keys** list, the composite **`title+released`** default key will take effect.
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/f857c323-dd1b-4332-8fc1-a85522258322)
 
