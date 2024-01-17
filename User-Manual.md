@@ -2,7 +2,7 @@
 
 Opening Compare41 shows the project window dialog. Any existing projects will be displayed under recent projects.
 
-**New** button is used for creating a new comparison project. See [Project Settings](#).
+**New** button is used for creating a new comparison project. See [Project Settings](#project-settings).
 
 **Load** button is used for loading an existing project that was saved, usually from another machine.
 
@@ -58,7 +58,7 @@ Neo4j server credentials.
 
 Manage projects by clicking on the three-dots icon besides each project.
 
-**Edit** projects by clicking on the Edit option in the context menu. This will take you back to the [project settings](User-Manual#project-settings).
+**Edit** projects by clicking on the Edit option in the context menu. This will take you back to the [project settings](#project-settings).
 
 **Duplicate** projects by clicking on the Duplicate option in the context menu. The duplicated project will have the “duplicate” suffix.
 
