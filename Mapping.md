@@ -16,7 +16,7 @@ In the text field, enter the label name you wish to exclude. You can use a wildc
 
 Default labels such as _Bloom_Perspective_, _FunctionalId_ and _RefractorVersion_ are set initially for **Neo4j** and **Blueprint41** and can be removed from the list if not needed.
 
-To learn more about excluding labels, see [Labels](./Labels).
+> ℹ️ To learn more about excluding labels, see [Labels](./Labels).
 
 ## Entity Mapping
 
@@ -34,7 +34,7 @@ An icon of a key might show up next to the status of an **entity**. This is comm
 
 This means that a unique identifier for that entity is missing. This can be fixed by adding keys for those entities manually.
 
-> 📝 **Note:** To learn about adding keys, see [Keys](./Additional-Topics#Keys).
+> ℹ️ To learn about adding keys, see [Keys](./Additional-Topics#Keys).
 
 If keys are set properly for all **entities** that are in scope of your compare, there should no longer be missing key icons visible.
 
