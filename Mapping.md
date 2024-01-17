@@ -40,7 +40,7 @@ If keys are set properly for all **entities** that are in scope of your compare,
 
 ### Entity Status
 
-#### Mapped Entities
+### Mapped Entities
 
 Mapped Entities are the **entities** that have identical **labels** and **properties** detected in both databases.
 
@@ -50,7 +50,7 @@ Unmapping a Mapped **entity** will result in two Unmapped **entities** in the le
 
 You can also unmap each [property](#entity-properties) of an **entity** individually and it will result in the **entity** being [Partially Mapped](#partially-mapped-entities).
 
-#### Unmapped Entities
+### Unmapped Entities
 
 Unmapped Entities are entities that have no **label-** and/or **property-** matches and only exist on the left or right-side of the entity panel.
 
@@ -63,7 +63,7 @@ In the mapping dialog, choose the **entities** you wish to map from the dropdown
 The entity will now be marked as either [Mapped](#mapped-entities) or [Partially Mapped](#partially-mapped-entities).
 You can also press **Enter** after selecting two Unmapped **entities** to automatically map them without showing the dialog.
 
-#### Partially Mapped Entities
+### Partially Mapped Entities
 
 An item is Partially Mapped if one or more of its **properties** is unmapped.
 
