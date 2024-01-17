@@ -77,7 +77,7 @@ To access the profile menu, click on the user icon on the bottom left.
 
 To check the account license details, click on the Info option in the profile menu.
 
-For more information about getting a license, see [Creating Account](./getting-started#creating-account).
+> ℹ️  For more information about getting a license, see [Creating Account](./getting-started#creating-account).
 
 &nbsp;
 
