@@ -2,6 +2,8 @@
 * [Introduction](../wiki)
 * [Glossary](./Glossary)
 * [Getting Started](./Getting-Started)
+  * [Creating Account](./Getting-Started#Creating-Account)
+  * [Installation](./Getting-Started#Installation)
 * [User Manual](./User-Manual)
   * [Projects](./User-Manual#projects)
     * [Projects Settings](./User-Manual#projects-settings)
