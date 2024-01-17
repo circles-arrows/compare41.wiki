@@ -55,7 +55,11 @@ Default labels such as _Bloom_Perspective_, _FunctionalId_ and _RefractorVersion
 
 Expand the dropdown to select which entity types **(Nodes or Relationships)** to display.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/480fcbf4-5c76-4ee1-ae41-13df127ca62d)
+
 Sort and filter results with the **Sort/Filter** dropdown.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/edb567fe-71d4-40e8-b200-3ba1e2bb9827)
 
 Filter **entities** by status or filter by name using the **Search** text field.
 
