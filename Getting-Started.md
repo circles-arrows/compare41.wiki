@@ -22,7 +22,11 @@ Setup and restore the databases that you want to compare.
 
 ### Install Compare41
 
+![image73](https://github.com/circles-arrows/compare41/assets/121929116/407174a5-77b2-4b4a-a8e7-9fbacdc19bc8)
+
 ### Login using an account
+
+![image71](https://github.com/circles-arrows/compare41/assets/121929116/15ba2b2d-bec4-4e15-937e-d89542968424)
 
 &nbsp;
 
