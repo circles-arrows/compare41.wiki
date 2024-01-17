@@ -1,5 +1,3 @@
-# Sync Options
-
 Compare41 provides 3 synchronization options that users can choose from. These options, if enabled, will determine the actions that will be performed by the application.
 
 **Create** will create items in the **Target** database that only exist in the **Source**.
