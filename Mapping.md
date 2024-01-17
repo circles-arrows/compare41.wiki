@@ -38,7 +38,7 @@ _**Note**: To learn about adding keys, see [Keys](#)._
 
 If keys are set properly for all **entities** that are in scope of your compare, there should no longer be missing key icons visible.
 
-## Entity Status
+### Entity Status
 
 #### Mapped Entities
 
