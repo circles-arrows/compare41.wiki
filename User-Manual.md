@@ -88,9 +88,8 @@ Clicking on the Use Another License option in the profile menu displays the logi
 A dialog will show if the license entered is expired.
 
 &nbsp;
-
 <div align="center">
-  <h4><a href="./getting-started">Getting Started</a> : Previous
+  <h4><a href="./Getting-Started">Getting Started</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./mapping">Mapping</a></h4>
+  Next : <a href="./Mapping">Mapping</a></h4>
 </div>
