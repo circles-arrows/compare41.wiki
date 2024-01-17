@@ -136,7 +136,7 @@ Load previously saved selection instead of adding items manually.
 
 Click the dropdown button beside the **Sync Preview** button, and click **Load saved selection**.
 
-> ℹ️ **Note:** For information on how to save selections, see [Save Selection](./Sync#save-selection).
+> ℹ️ For information on how to save selections, see [Save Selection](./Sync#save-selection).
 
 Select a saved selection to load. You will then automatically be taken to the **Sync** tab.
 
