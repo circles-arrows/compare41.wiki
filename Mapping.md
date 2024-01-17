@@ -97,7 +97,7 @@ To learn more about property mode, see [Dynamic/Static Properties](#).
 &nbsp;
 
 <div align="center">
-  <h4><a href="./user-manual#projects">Projects</a> : Previous
+  <h4><a href="./user-manual#Projects">Projects</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./compare">Compare</a></h4>
+  Next : <a href="./Compare">Compare</a></h4>
 </div>
