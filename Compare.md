@@ -56,76 +56,75 @@ The **View As** dropdown menu is used to select a perspective or interpretation 
     </thead>
     <tbody>
         <tr>
-            <td rowspan=3>Long</td>
-            <td>String *</td>
+            <td rowspan=3 align="center">Long</td>
+            <td align="center">String *</td>
             <td></td>
         </tr>
         <tr></tr>
         <tr>
-            <td>DateTime</td>
-            <td>Milliseconds elapsed since 1970</td>
+            <td align="center">DateTime</td>
+            <td align="center">Milliseconds elapsed since 1970</td>
         </tr> 
         <tr></tr>       
         <tr>
-            <td rowspan=5>String</td>
-            <td>String *</td>
+            <td rowspan=5 align="center">String</td>
+            <td align="center">String *</td>
             <td></td>
         </tr>
         <tr></tr>
         <tr>
-            <td>Json</td>
-            <td>Adds Json formatting and indentation</td>           
+            <td align="center">Json</td>
+            <td align="center">Adds Json formatting and indentation</td>           
         </tr>
         <tr></tr>
         <tr>
-            <td>Base64</td>
-            <td>ByteArray after Base64 decode</td>            
+            <td align="center">Base64</td>
+            <td align="center">ByteArray after Base64 decode</td>            
         </tr>
         <tr></tr>
         <tr>
-            <td rowspan=3>Map</td>
-            <td>Json *</td>
+            <td rowspan=3 align="center">Map</td>
+            <td align="center">Json *</td>
             <td></td>
         </tr>
         <tr></tr>
         <tr>
-            <td>String *</td>
+            <td align="center">String *</td>
             <td></td>
         </tr>
         <tr></tr>
         <tr>
-            <td rowspan=11>ByteArray</td>
-            <td>HexDump *</td>
+            <td rowspan=11 align="center">ByteArray</td>
+            <td align="center">HexDump *</td>
             <td></td>
         </tr>
         <tr></tr>
         <tr>
-            <td>ASCII</td>
-            <td>String after encoding was applied</td>            
+            <td align="center">ASCII</td>
+            <td align="center">String after encoding was applied</td>            
         </tr>
         <tr></tr>
         <tr>
-            <td>UTF8</td>
-            <td>String after encoding was applied</td>           
+            <td align="center">UTF8</td>
+            <td align="center">String after encoding was applied</td>           
         </tr>
         <tr></tr>
         <tr>
-            <td>UTF16</td>
-            <td>String after encoding was applied</td>           
+            <td align="center">UTF16</td>
+            <td align="center">String after encoding was applied</td>           
         </tr>
         <tr></tr>
         <tr>
-            <td>UTF32</td>
-            <td>String after encoding was applied</td>           
+            <td align="center">UTF32</td>
+            <td align="center">String after encoding was applied</td>           
         </tr>
         <tr></tr>
         <tr>
-            <td>Compressed</td>
-            <td>String after zlib decompression</td>           
+            <td align="center">Compressed</td>
+            <td align="center">String after zlib decompression</td>           
         </tr>
     </tbody>
 </table>
-
 
 
 
