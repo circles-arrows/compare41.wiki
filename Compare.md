@@ -141,7 +141,7 @@ _**Note:** For information on how to save selections, see [Save Selection](#)._
 Select a saved selection to load. You will then automatically be taken to the **Sync** tab.
 
 <div align="center">
-  <h4><a href="./mapping">Mapping</a> : Previous
+  <h4><a href="./Mapping">Mapping</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./sync">Sync</a></h4>
+  Next : <a href="./Sync">Sync</a></h4>
 </div>
