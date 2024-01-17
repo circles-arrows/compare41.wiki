@@ -1,8 +1,6 @@
-# Labels
-
 A **Label** is a name or identifier to a Node or a Relationship. Labels group similar **nodes** or **relationships** together.
 
-## Best practices
+# Best practices
 
 Excluding labels will sometimes result in grouping entities together that have the same labels left (after the exclusion of one or more labels).
 
@@ -12,19 +10,19 @@ For example, we have an **entity** that has two labels **`(OS, Software)`** and 
 
 When we exclude the label **`OS`**, all items of the entity **`(OS, Software)`** will be grouped under the **`Software`** entity.
 
-### Using Wildcards (\*)
+## Using Wildcards (\*)
 
 You can use a wildcard (\*) to exclude multiple labels at once.
 
-#### Starts With (keyword\*)
+### Starts With (keyword\*)
 
 Exclude a label that starts with capital **`S`**, you can use **`S*`**.
 
-#### Contains With (\*keyword\*)
+### Contains With (\*keyword\*)
 
 Exclude a label that contains with **`ch`**, you can use **`ch*`**.
 
-#### Ends With (\*keyword)
+### Ends With (\*keyword)
 
 Exclude a label that ends with **`ter`**, you can use **`*ter`**.
 
