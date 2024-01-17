@@ -22,9 +22,13 @@ In the text field, enter the **default key** name.
 
 You can also combine two or more **properties** as a key (=composite key), for example: **`name+born`**. To define such a composite key, separate the properties by either the plus (`+`) sign, comma (`,`), colon (`:`), or semicolon (`;`).
 
+![image73](https://github.com/circles-arrows/compare41/assets/121929116/a6df37b3-6347-4805-b33c-e211c8cbbf7c)
+
 Keys in the default-key list are assigned to Entities from top to bottom.
 
 An example given below shows that in the Movie entity, the **`title`** property is being used as a key and the released property is not. This is because even though the **`released`** property is defined in a composite key within the list, there is an entry of the **`title`** property that exists higher to it.
+
+![image8](https://github.com/circles-arrows/compare41/assets/121929116/c321a42b-e851-49ed-9d7f-db35fca5373a)
 
 > 💡**Tip:** By including surrogate keys, like a **`uuID`** across your entities (nodes & relationships) in your database and setting those as default-keys in Compare41, you can avoid the need to set keys per entity manually. When setting default keys, you can prioritize them (rank from top to bottom in the list).
 
@@ -67,21 +71,32 @@ Filter **entities** by status or filter by name using the **Search** text field.
 
 An icon of a key might show up next to the status of an **entity**. This is common when first-time setting up the mapping of **entities**.
 
+![image67](https://github.com/circles-arrows/compare41/assets/121929116/979e94f3-1158-45fe-86c4-e6ff971fb7d2)
+
 This means that a unique identifier for that entity is missing. This can be fixed by adding keys for those entities manually.
 
 > ℹ️ To learn about adding keys, see [Keys](./Additional-Topics#Keys).
 
 If keys are set properly for all **entities** that are in scope of your compare, there should no longer be missing key icons visible.
 
+![image50](https://github.com/circles-arrows/compare41/assets/121929116/a8204095-c0ae-4213-9055-6862bfc48bfa)
+
+&nbsp;
 ### Entity Status
 
 ### Mapped Entities
 
 Mapped Entities are the **entities** that have identical **labels** and **properties** detected in both databases.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/6560a540-c029-4e84-87a1-7f896537e7c7)
+
 Unmap an **entity** by right clicking and selecting **Unmap**.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/fbe7e5b5-740b-4b43-bb76-d2a218115ea4)
+
 Unmapping a Mapped **entity** will result in two Unmapped **entities** in the left- and right-side of the entity-panel.
+
+![image15](https://github.com/circles-arrows/compare41/assets/121929116/e0036102-94c0-4ca1-94bc-592b13d6d343)
 
 You can also unmap each [property](#entity-properties) of an **entity** individually and it will result in the **entity** being [Partially Mapped](#partially-mapped-entities).
 
@@ -91,9 +106,15 @@ Unmapped Entities are entities that have no **label-** and/or **property-** matc
 
 To show only the unmapped **entities**, in the entity panel, click the **Sort/Filter** dropdown and uncheck both the **Mapped** and **Partially Mapped** items.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/c910ee91-2f86-40ff-b5b5-c03dff3d0769)
+
 To map an unmapped item, simply right-click on the item and choose the **Map** option from the menu.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/c4374f35-dbea-4ca1-92ab-c0b9a895651c)
+
 In the mapping dialog, choose the **entities** you wish to map from the dropdown menu, and then click the **Map** button.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/30599577-1564-4126-a5a9-1ea79732c134)
 
 The entity will now be marked as either [Mapped](#mapped-entities) or [Partially Mapped](#partially-mapped-entities).
 You can also press **Enter** after selecting two Unmapped **entities** to automatically map them without showing the dialog.
@@ -104,28 +125,50 @@ An item is Partially Mapped if one or more of its **properties** is unmapped.
 
 To view only the Partially Mapped items, in the entity panel, click the **Sort/Filter** dropdown and uncheck the **Mapped** and **Unmapped** items.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/11c0c541-0e71-4bd8-ab0f-3a579abf5bf6)
+
 A place holder will display on the other side of the property if it is unmapped to another.
+
+![image52](https://github.com/circles-arrows/compare41/assets/121929116/68a23f66-1aca-470c-adac-7220a9850e87)
 
 To map a Partially Mapped **entity**, first click on it in the entity panel. Then in the [property-panel](#entity-properties), simply right-click on an unmapped property and choose the **Map** option from the menu.
 
+![image12](https://github.com/circles-arrows/compare41/assets/121929116/2156e13b-14c0-499d-985e-3be3305f76e2)
+
 In the mapping dialog, choose the **properties** you wish to map from the dropdown menu, and then click the **Map** button.
 
+![image75](https://github.com/circles-arrows/compare41/assets/121929116/4e2d51a7-bff4-4e07-8087-a973edb5676a)
+
 If the properties share the same **type** and **name**, they will be **Mapped**. Otherwise, they will be **Partially Mapped** as shown in the example below.
+
 Also, the **entity** selected in the Entity panel will now be **Mapped** if none of its **properties** remain unmapped.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/8eb583cf-a6f6-4759-a4e2-b88cd7831bcd)
 
 The **Compare** button starts the compare process and will open the compare tab to show the comparison results.
 
+![image62](https://github.com/circles-arrows/compare41/assets/121929116/5f8b9426-53f0-4e7a-a4a5-7ff988c4ea23)
+
+&nbsp;
 ## Entity Properties
 
 The **Properties** panel shows the properties of the selected **entity** (node-type or relationship-type) in the entity panel.
 
+![image14](https://github.com/circles-arrows/compare41/assets/121929116/61da0182-11ec-4323-ad47-b62b9ba75e52)
+
 You can also set keys on the property panel by right clicking on the **property** and clicking on **Set as Key**.
 
+![image36](https://github.com/circles-arrows/compare41/assets/121929116/6d45f88d-57f5-4eab-9744-c92349ed05d2)
+
 Filter the results using the filter dropdown.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1616274d-7ef5-42eb-a219-e3ae7531c74f)
 
 Find a specific **entity** by entering its name in the **Search** field.
 
 Click the ⚙️ icon if you wish to change the default **Property Mode**.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1dc9be1c-9304-49a4-a481-a92c66da7ffd)
 
 > ℹ️ To learn more about property mode, see [Dynamic/Static Properties](./Dynamic-&-Static-Properties).
 
