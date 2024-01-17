@@ -12,7 +12,7 @@ To revert properties to static status, go to the **Dynamic Properties** panel, s
 
 By setting the default Property Mode to Dynamic for an entity, any newly added properties for that entity will also be Dynamic, and vice versa.
 
-To set the default **Property Mode** for each entity, choose the entity in the entity panel, click the gear icon in the properties panel, and switch the **Property Mode**.
+To set the default **Property Mode** for each entity, choose the entity in the entity panel, click the ⚙️ icon in the properties panel, and switch the **Property Mode**.
 
 You can also set the default **Property Mode** from the entity panel by right-clicking the selected entities and selecting the **Mark as dynamic** menu.
 
