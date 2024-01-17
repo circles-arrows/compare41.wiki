@@ -1,9 +1,36 @@
 The **Mapping** tab defines how **entities** and their **properties** are mapped between the two databases you want to compare.
 
+![image46](https://github.com/circles-arrows/compare41/assets/121929116/9784417c-f22d-46f1-92d5-6c344af4ec06)
+
 ## Default Keys
+
 The **Default** Keys panel is for setting up default key fields of the node types and relationship types.
 
-In the given model, every node type has a **`"uuid"`** field, serving as the identifier. Instead of specifying keys for each node type individually, you can establish a default key field in the **Default Keys** panel.
+In the given model, every node type has a **`uuid`** field, serving as the identifier. Instead of specifying keys for each node type individually, you can establish a default key field in the **Default Keys** panel.
+
+![image30](https://github.com/circles-arrows/compare41/assets/121929116/6af4eb82-3f24-4c59-b2ba-d513991312c0)
+
+> 📝 **Note:** Keys are case-sensitive.
+
+Expand the dropdown. Choose either the Node- or Relationship-entities type you want to define a **default key** field for.
+
+![image47](https://github.com/circles-arrows/compare41/assets/121929116/ddc8070c-4798-4d87-8d73-b2a2e93bd0f4)
+
+In the text field, enter the **default key** name.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/5b3b0193-795c-4837-bb2f-d5fbf081b61c)
+
+You can also combine two or more **properties** as a key (=composite key), for example: **`name+born`**. To define such a composite key, separate the properties by either the plus (`+`) sign, comma (`,`), colon (`:`), or semicolon (`;`).
+
+Keys in the default-key list are assigned to Entities from top to bottom.
+
+An example given below shows that in the Movie entity, the **`title`** property is being used as a key and the released property is not. This is because even though the **`released`** property is defined in a composite key within the list, there is an entry of the **`title`** property that exists higher to it.
+
+> 💡**Tip:** By including surrogate keys, like a **`uuID`** across your entities (nodes & relationships) in your database and setting those as default-keys in Compare41, you can avoid the need to set keys per entity manually. When setting default keys, you can prioritize them (rank from top to bottom in the list).
+
+> ℹ️ To learn more about how to set up keys, see [Keys](#).
+
+&nbsp;
 
 ## Exclude Labels
 
@@ -14,9 +41,13 @@ The **Exclude Label** panel is for ignoring labels for mapping and comparison. W
 
 In the text field, enter the label name you wish to exclude. You can use a wildcard (*) to exclude multiple labels at once. See using [wildcards](./Labels#using-wildcards-).
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/7a81bbf6-705b-4ae9-aee6-fb95fe766421)
+
 Default labels such as _Bloom_Perspective_, _FunctionalId_ and _RefractorVersion_ are set initially for **Neo4j** and **Blueprint41** and can be removed from the list if not needed.
 
 > ℹ️ To learn more about excluding labels, see [Labels](./Labels).
+
+&nbsp;
 
 ## Entity Mapping
 
@@ -101,3 +132,4 @@ Click the ⚙️ icon if you wish to change the default **Property Mode**.
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
   Next : <a href="./Compare">Compare</a></h4>
 </div>
+
