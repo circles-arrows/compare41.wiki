@@ -45,7 +45,7 @@ You can proceed by selecting either **Force** or **Continue**.
 
 To check the issue, you can select **Cancel** and click the item that has an issue.
 
-To learn more about sync issues, see  [Sync Issues](./Sync#sync-issues).
+> ℹ️ To learn more about sync issues, see  [Sync Issues](./Sync#sync-issues).
 
 After synchronization, the 200 items have been removed from the target database **(net-prod)** because they are not present in the source database **(net-backup)**.
 
