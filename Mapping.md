@@ -20,7 +20,7 @@ To learn more about excluding labels, see [Excluding Labels](#).
 
 ## Entity Mapping
 
-**Entity** panel is for mapping out node- and relationship-types between the two databases. The panel shows which **entities** are ‘Mapped’, ‘Partially mapped’ or ‘Unmapped’.
+**Entity** panel is for mapping out node- and relationship-types between the two databases. The panel shows which **entities** are **`Mapped`**, **`Partially mapped`** or **`Unmapped`**.
 
 Expand the dropdown to select which entity types **(Nodes or Relationships)** to display.
 
@@ -34,7 +34,7 @@ An icon of a key might show up next to the status of an **entity**. This is comm
 
 This means that a unique identifier for that entity is missing. This can be fixed by adding keys for those entities manually.
 
-_**Note**: To learn about adding keys, see [Keys](#)._
+> 📝 **Note:** To learn about adding keys, see [Keys](#).
 
 If keys are set properly for all **entities** that are in scope of your compare, there should no longer be missing key icons visible.
 
@@ -92,7 +92,7 @@ Find a specific **entity** by entering its name in the **Search** field.
 
 Click the gear icon if you wish to change the default **Property Mode**.
 
-To learn more about property mode, see [Dynamic/Static Properties](#).
+> ℹ️ To learn more about property mode, see [Dynamic/Static Properties](#).
 
 &nbsp;
 
