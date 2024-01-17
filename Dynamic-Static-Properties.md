@@ -1,5 +1,3 @@
-# Dynamic/Static Properties
-
 Entity may occasionally include ad-hoc properties added for specific purposes. To simplify, consider consolidating these ad-hoc properties into a single property. This makes it easier to exclude them when mapping and comparing.
  
 **Dynamic properties** are used to combine **properties** and set as one **property**.
