@@ -1,9 +1,9 @@
 ### Compare41
 * [Introduction](../wiki)
-* [Glossary](./Glossary)
 * [Getting Started](./Getting-Started)
   * [Creating Account](./Getting-Started#Creating-Account)
   * [Installation](./Getting-Started#Installation)
+* [Glossary](./Glossary)
 * [User Manual](./User-Manual)
   * [Projects](./User-Manual#projects)
     * [Projects Settings](./User-Manual#projects-settings)
