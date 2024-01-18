@@ -32,7 +32,7 @@ The **Items** panel displays the items of the selected **entity** in the statist
 
 ### Adding Items to Sync
 
-To add individual items in the sync queue, select them in the [Items](./Compare#items) panel, right-click, and select **Add to Sync**.
+To add individual items in the sync queue, select them in the Items panel, right-click, and select **Add to Sync**.
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/cee6dbd9-c0a3-4a27-a1d1-c55502c9da51)
 
