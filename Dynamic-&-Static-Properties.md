@@ -4,7 +4,11 @@ Entity may occasionally include ad-hoc properties added for specific purposes. T
 
 To make a property dynamic, right click on the property and select **Mark as dynamic**.
 
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1f9bc511-4de5-4131-a907-d5cdc7522bae)
+
 When marking properties as dynamic, a new panel will appear showing a list of dynamic properties. Also, making properties dynamic will mark the node as [Partially Mapped](./Mapping#partially-mapped-entities).
+
+![image43](https://github.com/circles-arrows/compare41/assets/121929116/e3e6fa5e-9923-44b2-b73f-63c04b829ce4)
 
 To revert properties to static status, go to the **Dynamic Properties** panel, select the properties, and right-click to choose **Set as static**.
 
