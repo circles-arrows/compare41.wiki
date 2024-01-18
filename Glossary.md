@@ -14,7 +14,7 @@
 &nbsp;
 
 <div align="center">
-  <h4><a href="../wiki">Introduction</a> : Previous
+  <h4><a href="./Getting-Started">Getting Started</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./Getting-Started">Getting Started</a></h4>
+  Next : <a href="./User-Manual">User Manual</a></h4>
 </div>
