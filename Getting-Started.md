@@ -31,7 +31,7 @@ Setup and restore the databases that you want to compare.
 &nbsp;
 
 <div align="center">
-  <h4><a href="./Glossary">Glossary</a> : Previous
+  <h4><a href="../wiki">Introduction</a> : Previous
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
-  Next : <a href="./User-Manual">User Manual</a></h4>
+  Next : <a href="./Glossary">Glossary</a></h4>
 </div>
