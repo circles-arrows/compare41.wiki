@@ -47,7 +47,7 @@ In the text field, enter the label name you wish to exclude. You can use a wildc
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/7a81bbf6-705b-4ae9-aee6-fb95fe766421)
 
-Default labels such as _Bloom_Perspective_, _FunctionalId_ and _RefractorVersion_ are set initially for **Neo4j** and **Blueprint41** and can be removed from the list if not needed.
+Default labels such as _Bloom_Perspective_, _FunctionalId_ and _RefactorVersion_ are set initially for **Neo4j** and **Blueprint41** and can be removed from the list if not needed.
 
 > ℹ️ To learn more about excluding labels, see [Labels](./Labels).
 
