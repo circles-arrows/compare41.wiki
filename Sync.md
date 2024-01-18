@@ -30,7 +30,9 @@ In the deep sync algorithm, items are fetched recursively and will stop at the f
 
 Save the selection of the items to be synced, including their selected **properties/relationship-types**.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/2b40f665-2519-449e-b564-3c6335992d26)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/2c6b2ccf-e336-4a29-a7ec-93edbd98542f)
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/9b0c4e39-5bba-4b56-83a1-8c149d022fde)
 
 ## Generate Preview
 
@@ -38,7 +40,7 @@ The **Generate Preview** button checks for potential syncing issues and creates 
 
 The **Script Preview** panel will then appear displaying the synchronization scripts.
 
-![image84](https://github.com/circles-arrows/compare41/assets/121929116/f2c941a2-6a23-4796-a4ad-6f9bb8b9fdc6)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/c516341c-3057-4b3a-b9f0-38d8564053c5)
 
 ## Sync Issues
 
@@ -46,7 +48,7 @@ Sync issues can appear when generating scripts or during syncing.
 
 To display information about issues, click on an item in the **Items to sync** panel with an issue indicator message. A new panel for Sync Issues will appear displaying the issue message.
 
-![image49](https://github.com/circles-arrows/compare41/assets/121929116/f89a515c-3561-4e22-82db-f49c42262bb6)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/e27bd12d-3cdc-48cf-8f3b-cd8183985438)
 
 If issues are detected during syncing, the sync issues option dialog will prompt with options to proceed.
 
