@@ -5,5 +5,5 @@
 &nbsp;
 
 <div align="center">
-  <h4>Next : <a href="./Glossary">Glossary</a></h4>
+  <h4>Next : <a href="./Getting-Started">Getting Started</a></h4>
 </div>
