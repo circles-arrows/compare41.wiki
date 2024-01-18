@@ -14,7 +14,7 @@ Expand the dropdown to change the entity-type (either nodes or relationships) fo
 
 Select the entity for which you want to sync its **items** in the database, from the **Statistics Panel**. Right-click and then select **Add to Sync**. All the items of that **entity** in the database are now added to the **Sync queue**.
 
-![image29](https://github.com/circles-arrows/compare41/assets/121929116/9f659d7e-ee48-455f-a29e-64cd2235b504)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/3a1b90f5-ad6d-4952-9020-ae2a046489ca)
 
 In the **Add to Queue** dialog, you can select the options used during the sync.
 
