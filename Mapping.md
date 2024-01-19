@@ -125,19 +125,19 @@ An item is Partially Mapped if one or more of its **properties** is unmapped.
 
 To view only the Partially Mapped items, in the entity panel, click the **Sort/Filter** dropdown and uncheck the **Mapped** and **Unmapped** items.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/11c0c541-0e71-4bd8-ab0f-3a579abf5bf6)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/d935d891-6c4d-4af4-a7e1-8ca0bb969060)
 
 A place holder will display on the other side of the property if it is unmapped to another.
 
-![image52](https://github.com/circles-arrows/compare41/assets/121929116/68a23f66-1aca-470c-adac-7220a9850e87)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/bb2ebd7d-5e00-4867-ae22-a04824db62dc)
 
 To map a Partially Mapped **entity**, first click on it in the entity panel. Then in the [property-panel](#entity-properties), simply right-click on an unmapped property and choose the **Map** option from the menu.
 
-![image12](https://github.com/circles-arrows/compare41/assets/121929116/2156e13b-14c0-499d-985e-3be3305f76e2)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1a8e8d66-198a-474d-a4ee-b6474478bc96)
 
 In the mapping dialog, choose the **properties** you wish to map from the dropdown menu, and then click the **Map** button.
 
-![image75](https://github.com/circles-arrows/compare41/assets/121929116/4e2d51a7-bff4-4e07-8087-a973edb5676a)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1ecfd54c-dc6c-4545-973c-fb43341a2292)
 
 If the properties share the same **type** and **name**, they will be **Mapped**. Otherwise, they will be **Partially Mapped** as shown in the example below.
 
