@@ -45,7 +45,7 @@ The **Exclude Label** panel is for ignoring labels for mapping and comparison. W
 
 In the text field, enter the label name you wish to exclude. You can use a wildcard (*) to exclude multiple labels at once. See using [wildcards](./Labels#using-wildcards-).
 
-![Exclude Labels](https://github.com/circles-arrows/compare41/assets/121929116/d1afb39f-f49f-4a0a-acee-82c988024328)
+![Exclude Labels](https://github.com/circles-arrows/compare41/assets/121929116/e090aee3-2fe7-45ae-b292-a3de25a037c3)
 
 Default labels such as **`_Bloom_Perspective_`**, **`FunctionalId`** and **`RefactorVersion`** are set initially for **Neo4j** and **Blueprint41** and can be removed from the list if not needed.
 
