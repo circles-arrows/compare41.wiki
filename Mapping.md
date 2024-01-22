@@ -14,21 +14,21 @@ In the given model, every node type has a **`uuid`** field, serving as the ident
 
 Expand the dropdown. Choose either the Node- or Relationship-entities type you want to define a **default key** field for.
 
-![image47](https://github.com/circles-arrows/compare41/assets/121929116/ddc8070c-4798-4d87-8d73-b2a2e93bd0f4)
+![Default Keys](https://github.com/circles-arrows/compare41/assets/121929116/ecf111de-fdf1-4d51-8f6d-1eb285c1bb04)
 
 In the text field, enter the **default key** name.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/5b3b0193-795c-4837-bb2f-d5fbf081b61c)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/dfe892d5-82b9-433e-8252-fd19ce1dcc6d)
 
 You can also combine two or more **properties** as a key (=composite key), for example: **`name+born`**. To define such a composite key, separate the properties by either the plus (`+`) sign, comma (`,`), colon (`:`), or semicolon (`;`).
 
-![image73](https://github.com/circles-arrows/compare41/assets/121929116/a6df37b3-6347-4805-b33c-e211c8cbbf7c)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/c2240c7b-3439-426a-bcc0-c1026f234977)
 
 Keys in the default-key list are assigned to Entities from top to bottom.
 
-An example given below shows that in the Movie entity, the **`title`** property is being used as a key and the released property is not. This is because even though the **`released`** property is defined in a composite key within the list, there is an entry of the **`title`** property that exists higher to it.
+An example given below shows that in the **`Movie`** entity, the **`title`** property is being used as a key and the **`released`** property is not. This is because even though the **`released`** property is defined in a composite key within the list, there is an entry of the **`title`** property that exists higher to it.
 
-![image8](https://github.com/circles-arrows/compare41/assets/121929116/c321a42b-e851-49ed-9d7f-db35fca5373a)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/8f979b48-9104-4065-9c6a-6723111e3748)
 
 > 💡**Tip:** By including surrogate keys, like a **`uuID`** across your entities (nodes & relationships) in your database and setting those as default-keys in Compare41, you can avoid the need to set keys per entity manually. When setting default keys, you can prioritize them (rank from top to bottom in the list).
 
