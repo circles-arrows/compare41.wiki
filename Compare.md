@@ -6,7 +6,7 @@ The **Compare** tab presents the results of comparing both databases.
 
 The compare results are displayed on the statistics panel.
 
-![Results](https://github.com/circles-arrows/compare41/assets/121929116/86c81653-c14c-4b62-879b-b37f7bd14085)
+![Results](https://github.com/circles-arrows/compare41/assets/121929116/6d3cbe54-7690-41f8-a68e-9db28638786c)
 
 Expand the dropdown to change the entity-type (either nodes or relationships) for which you want to view the compare results.
 
