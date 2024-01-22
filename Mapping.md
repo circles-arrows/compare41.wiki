@@ -147,14 +147,14 @@ Also, the **entity** selected in the Entity panel will now be **Mapped** if none
 
 The **Compare** button starts the compare process and will open the compare tab to show the comparison results.
 
-![image62](https://github.com/circles-arrows/compare41/assets/121929116/5f8b9426-53f0-4e7a-a4a5-7ff988c4ea23)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/0a8672ac-61b0-4bfb-a8b6-868b91847f20)
 
 &nbsp;
 ## Entity Properties
 
 The **Properties** panel shows the properties of the selected **entity** (node-type or relationship-type) in the entity panel.
 
-![image14](https://github.com/circles-arrows/compare41/assets/121929116/61da0182-11ec-4323-ad47-b62b9ba75e52)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/6fe531cd-cf0d-4d65-9b86-c7cca2098b2e)
 
 You can also set keys on the property panel by right clicking on the **property** and clicking on **Set as Key**.
 
