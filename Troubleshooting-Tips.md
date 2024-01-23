@@ -1,9 +1,9 @@
 | Problem | Possible Causes | What to Do |
 | -------- | -------- | -------- |
 | If the app doesn't start after installation. | Missing resource files or dll. | Uninstall the current version. Download and install the latest version. (>1.3.0)|
-| On the Mapping tab, I get an error: key constraint is not unique. | The key for that node/relationship type is not unique. | Choose a property that is unique for each item. |
-| On the Compare tab, I don't see any records when I select the node/relationship type 🡲 select Filter 🡲 show Identical. | No identical items found.| |
-| On the Compare tab, some records are missing when I select the node/relationship type 🡲 select Filter 🡲 show Identical. | No identical items found. | |
+| On the **Mapping** tab, I get an error: key constraint is not unique. | The key for that node/relationship type is not unique. | Choose a property that is unique for each item. |
+| On the **Compare** tab, I don't see any records when I select the node/relationship type 🡲 select **Filter** 🡲 show **Identical**. | No identical items found.| |
+| On the **Compare** tab, some records are missing when I select the node/relationship type 🡲 select **Filter** 🡲 show **Identical**. | No identical items found. | |
 
 
 &nbsp;
