@@ -18,7 +18,7 @@ Select the entity for which you want to sync its **items** in the database, from
 
 In the **Add to Queue** dialog, you can select the options used during the sync.
 
-![image68](https://github.com/circles-arrows/compare41/assets/121929116/3f3bea30-ae6b-4091-859d-6477edbffa01)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/5e1005fd-e2af-43d1-8dcd-b0b6c77b1981)
 
 > ℹ️ To learn more about sync options, see [Sync Options](./Sync-Options).
 
@@ -28,13 +28,13 @@ You can also add individual items to sync. See [Adding items to sync](#adding-it
 
 The **Items** panel displays the items of the selected **entity** in the statistics panel.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/3264179c-bd5c-4075-af33-8fff2075b9d4)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/f7272710-f8b3-43ef-9f2f-c835759480f4)
 
 ### Adding Items to Sync
 
 To add individual items in the sync queue, select them in the Items panel, right-click, and select **Add to Sync**.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/cee6dbd9-c0a3-4a27-a1d1-c55502c9da51)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/74ec3a00-0471-4eff-89a5-a6d8e6722ccc)
 
 Click the **Sync Preview** button to view the synchronization queue and then customize the subgraph to synchronize.
 
@@ -42,11 +42,11 @@ Click the **Sync Preview** button to view the synchronization queue and then cus
 
 The **Properties** panel displays the properties of the selected item.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/0a704998-4c44-4203-8a1f-48e505abae98)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/cd044262-459d-4a09-9ade-6d92c4c280a6)
 
-Click the **`[…]`** button to show the **Property Details** dialog.
+Click the ![image](https://github.com/circles-arrows/compare41/assets/121929116/db3bfe42-386c-4262-964f-23aeac4350eb) button to show the **Property Details** dialog.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/39ddc8fc-dfe8-4166-a2f0-d9980e2ea455)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1d07c918-1aa9-4daf-a7cf-ba7b3e99be02)
 
 ## Property Details
 
@@ -156,13 +156,14 @@ Click the dropdown button beside the **Sync Preview** button, and click **Load s
 
 > ℹ️ For information on how to save selections, see [Save Selection](./Sync#save-selection).
 
-![image35](https://github.com/circles-arrows/compare41/assets/121929116/b7bbe337-1c4c-4d11-803a-193f61638a24)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/b2107b2f-71a4-405d-8fd4-44859670171f)
 
-![image82](https://github.com/circles-arrows/compare41/assets/121929116/5c4a3ed7-87dd-4690-9d59-5a265be36b50)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/91c60666-e221-4938-bbd0-5d629c6e16fb)
 
 Select a saved selection to load. You will then automatically be taken to the **Sync** tab.
 
-![image74](https://github.com/circles-arrows/compare41/assets/121929116/d956d544-1d67-4af9-ba65-592897762c49)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/90805f62-c5a3-416b-8b92-d5b305abca4c)
+
 
 &nbsp;
 <div align="center">
