@@ -1,3 +1,3 @@
-### [Download Compare41](https://www.circlesarrows.com)
-
-<div align="center"> Download </div>
+<div align="center">
+  <h3><a href="https://www.circlesarrows.com">Download Compare41</a></h3>
+</div>
