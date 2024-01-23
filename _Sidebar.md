@@ -42,3 +42,4 @@
       * [Creating Items](./Sync-Options#creating-items)
       * [Overwriting Items](./Sync-Options#overwriting-items)
       * [Deleting Items](./Sync-Options#deleting-items)
+* [Troubleshooting Tips](./Troubleshooting-Tips)
