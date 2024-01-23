@@ -75,5 +75,7 @@ After synchronization, the 200 items have been removed from the target database 
 
 &nbsp;
 <div align="center">
-  <h4><a href="./Dynamic-&-Static-Properties">Dynamic & Static Properties</a> : Previous</h4>
+  <h4><a href="./Dynamic-&-Static-Properties">Dynamic & Static Properties</a> : Previous
+  &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 
+  Next : <a href="./Troubleshooting-Tips">Troubleshooting Tips</a></h4>
 </div>
