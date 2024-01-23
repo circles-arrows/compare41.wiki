@@ -1,12 +1,12 @@
 The **Compare** tab presents the results of comparing both databases.
  
-![Compare Ta](https://github.com/circles-arrows/compare41/assets/121929116/37d0701e-f1bf-42fb-adbb-5574e3e2f17f)
+![Compare Tab](https://github.com/circles-arrows/compare41/assets/121929116/37d0701e-f1bf-42fb-adbb-5574e3e2f17f)
 
 ## Results
 
 The compare results are displayed on the statistics panel.
 
-![Results](https://github.com/circles-arrows/compare41/assets/121929116/6d3cbe54-7690-41f8-a68e-9db28638786c)
+![Results](https://github.com/circles-arrows/compare41/assets/121929116/0c10c51a-7792-4e5d-b1cf-0c54ce4d73d0)
 
 Expand the dropdown to change the entity-type (either nodes or relationships) for which you want to view the compare results.
 
@@ -14,7 +14,7 @@ Expand the dropdown to change the entity-type (either nodes or relationships) fo
 
 Select the entity for which you want to sync its **items** in the database, from the **Statistics Panel**. Right-click and then select **Add to Sync**. All the items of that **entity** in the database are now added to the **Sync queue**.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/3a1b90f5-ad6d-4952-9020-ae2a046489ca)
+![Adding Entities to Sync](https://github.com/circles-arrows/compare41/assets/121929116/39a4cb44-c339-4d84-a4c4-3ca0b102eebd)
 
 In the **Add to Queue** dialog, you can select the options used during the sync.
 
