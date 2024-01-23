@@ -9,7 +9,7 @@
 * **Project** - the (stored) set-up, definition and detailed configuration of a comparison between 2 databases in Compare41.
 * **Mapping** - they way how **entities** and their **properties** in one database are linked for comparison to similar **entities** and **properties** in the other database that you want to compare with in Compare41.
 * **Relationships** - the connections between **nodes**. Sometimes they are referred to as edges or links. I.e. **`person A`** [works-at] **`location Amsterdam`**.  \
-**Relationship-type** - a set of similar **relationships** between **node-types** in a graph database. I.e. (person) [:works_at] (location); (person) [:executed] (transaction) 
+**Relationship-type** - a set of similar **relationships** between **node-types** in a graph database. I.e. **`(person) [:works_at] (location)`**; **`(person) [:executed] (transaction)`**
 
 &nbsp;
 
