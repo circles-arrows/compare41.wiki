@@ -6,19 +6,19 @@ The **Sync Preview** tab manages the database synchronization process.
 
 The **Items to Sync** panel displays for what **entities** (nodes & relations) which **items** and their related **items** will be synced from one database to another database. 
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/56e0ddaf-01de-4cda-a2ec-9667c4f7f841)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/27124532-7d89-4547-aa0e-609facf17191)
 
 ### Properties
 
 Expand the **Properties to Include** option to select what **properties** to include in synchronization.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/e18e0c55-693d-4649-9bb2-e6189fb696b6)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/04bef22e-249a-4776-b73a-5d8748f547d9)
 
 ### Relationships
 
 Expand the **Relationships to Include** option to select what **relationships** to include in synchronization.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/bd01f2ad-dfae-4764-bde1-1c3086e2595e)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/b3553619-c981-4172-accf-766caf9e6cb8)
 
 In the deep sync algorithm, items are fetched recursively and will stop at the first item considered as a duplicate. Items considered as duplicates will have strikethrough texts.
 
@@ -30,9 +30,9 @@ In the deep sync algorithm, items are fetched recursively and will stop at the f
 
 Save the selection of the items to be synced, including their selected **properties/relationship-types**.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/2c6b2ccf-e336-4a29-a7ec-93edbd98542f)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/8ed17c69-8057-4eea-b7a8-a0b157fc13e6)
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/9b0c4e39-5bba-4b56-83a1-8c149d022fde)
+![image](https://github.com/circles-arrows/compare41/assets/121929116/1cf74312-080c-4815-b723-12e41102ed00)
 
 ## Generate Preview
 
