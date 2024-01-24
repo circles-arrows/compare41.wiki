@@ -22,6 +22,7 @@
     * [Load Save Selection](./Compare#load-saved-selection)
   * [Sync](./Sync)
     * [Items to Sync](./Sync#items-to-sync)
+    * [Include/Exclude Subtree Recursively](./Sync#includeexclude-subtree-recursively)
     * [Save Selection](./Sync#save-selection)
     * [Generate Preview](./Sync#generate-preview)
     * [Sync Issues](./Sync#sync-issues)
