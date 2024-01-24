@@ -26,6 +26,14 @@ In the deep sync algorithm, items are fetched recursively and will stop at the f
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/94553338-9a62-4f17-aa4a-e618774265b5)
 
+## Include/Exclude Subtree Recursively
+
+To include node type relationships and its sub items, right-click the item and select **`Include Sub-tree Recursively`**.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/3c1ee7ee-bcd3-43f3-8577-1f2e082aace8)
+
+To exclude, select **`Exclude Sub-tree Recursively`**.
+
 ## Save Selection
 
 Save the selection of the items to be synced, including their selected **properties/relationship-types**.
