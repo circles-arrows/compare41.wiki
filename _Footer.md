@@ -1,3 +1,3 @@
 <div align="center">
-   <h4>Download Compare41 at <a href="https://www.circlesarrows.com">www.circlesarrows.com</a></h4>
+   <h3>Download Compare41 at <a href="https://www.circlesarrows.com">www.circlesarrows.com</a></h3>
 </div>
