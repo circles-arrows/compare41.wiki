@@ -2,7 +2,7 @@
 
 Opening Compare41 shows the project window dialog. Any existing projects will be displayed under recent projects.
 
-![image11](https://github.com/circles-arrows/compare41/assets/121929116/ba93fb57-775c-4c88-be55-a024949f0b4c)
+![Recent Projects](https://github.com/circles-arrows/compare41/assets/131438655/a90a7887-c21d-4cac-89a9-20be7f2ce6b0)
 
 **New** button is used for creating a new comparison project. See [Project Settings](#project-settings).
 
@@ -13,7 +13,7 @@ Opening Compare41 shows the project window dialog. Any existing projects will be
 
 The Project Settings panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
 
-![image31](https://github.com/circles-arrows/compare41/assets/121929116/6ee7e376-d5dc-4bcd-b153-11757a99b9ed)
+![Project Settings](https://github.com/circles-arrows/compare41/assets/131438655/e31f52e9-89f5-4cde-960a-306dbef8910b)
 
 &nbsp;
 ### Routing Options
