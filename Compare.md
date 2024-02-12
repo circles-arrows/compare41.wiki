@@ -1,6 +1,6 @@
 The **Compare** tab presents the results of comparing both databases.
  
-![Compare Tab](https://github.com/circles-arrows/compare41/assets/121929116/37d0701e-f1bf-42fb-adbb-5574e3e2f17f)
+![CompareTab](https://github.com/circles-arrows/compare41/assets/131438655/98214eff-6fb6-4e78-9312-0d027b25e32e)
 
 ## Results
 
