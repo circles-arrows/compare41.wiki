@@ -78,7 +78,7 @@ Manage projects by clicking on the three-dots icon besides each project.
 
 To access the profile menu, click on the user icon on the bottom left.
 
-![image21](https://github.com/circles-arrows/compare41/assets/121929116/9c4e9cb5-56be-4a4f-b564-409b33274e53)
+![Profile Menu](https://github.com/circles-arrows/compare41/assets/131438655/03edc177-26f5-4398-9105-8f1cde4c3645)
 
 &nbsp;
 
