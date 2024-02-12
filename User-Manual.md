@@ -62,7 +62,7 @@ Neo4j server credentials.
 
 Manage projects by clicking on the three-dots icon besides each project.
 
-![image69](https://github.com/circles-arrows/compare41/assets/121929116/02cb3104-c9b9-4e19-822d-42a6c20ab19b)
+![Manage Project](https://github.com/circles-arrows/compare41/assets/131438655/22d1d0ee-9bf8-4d67-867b-18f2e076912a)
 
 **Edit** projects by clicking on the Edit option in the context menu. This will take you back to the [project settings](#project-settings).
 
