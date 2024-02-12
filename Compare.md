@@ -18,7 +18,7 @@ Select the entity for which you want to sync its **items** in the database, from
 
 In the **Add to Queue** dialog, you can select the options used during the sync.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/5e1005fd-e2af-43d1-8dcd-b0b6c77b1981)
+![AddToSync](https://github.com/circles-arrows/compare41/assets/131438655/06d4ea40-59fe-435b-894a-47d6d08d272d)
 
 > ℹ️ To learn more about sync options, see [Sync Options](./Sync-Options).
 
