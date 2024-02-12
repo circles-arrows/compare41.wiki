@@ -18,7 +18,7 @@ Expand the dropdown. Choose either the Node- or Relationship-entities type you w
 
 In the text field, enter the **default key** name.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/dfe892d5-82b9-433e-8252-fd19ce1dcc6d)
+![Key EnterName](https://github.com/circles-arrows/compare41/assets/131438655/7cc8b0ef-c375-4440-bf99-18f1b7a5b5e2)
 
 You can also combine two or more **properties** as a key (=composite key), for example: **`name+born`**. To define such a composite key, separate the properties by either the plus (`+`) sign, comma (`,`), colon (`:`), or semicolon (`;`).
 
