@@ -1,6 +1,6 @@
 The **Sync Preview** tab manages the database synchronization process.
 
-![image81](https://github.com/circles-arrows/compare41/assets/121929116/afa3ce7c-a0c2-48d3-87b9-fdcc5ab00832)
+![SyncTab](https://github.com/circles-arrows/compare41/assets/131438655/060f6f70-aee9-44f5-ba38-98f3ae467487)
 
 ## Items to Sync
 
