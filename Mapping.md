@@ -1,6 +1,6 @@
 The **Mapping** tab defines how **entities** and their **properties** are mapped between the two databases you want to compare.
 
-![Mapping Tab](https://github.com/circles-arrows/compare41/assets/121929116/47fc5a5f-c6a2-4fd4-9837-b22781b59b7b)
+![Mapping Tab](https://github.com/circles-arrows/compare41/assets/131438655/0bd67c52-303c-4f0a-99c4-694d3fef0b74)
 
 ## Default Keys
 
