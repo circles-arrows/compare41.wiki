@@ -14,7 +14,7 @@ In the given model, every node type has a **`uuid`** field, serving as the ident
 
 Expand the dropdown. Choose either the Node- or Relationship-entities type you want to define a **default key** field for.
 
-![Default Keys](https://github.com/circles-arrows/compare41/assets/121929116/ecf111de-fdf1-4d51-8f6d-1eb285c1bb04)
+![Keys Nodes/Relationship](https://github.com/circles-arrows/compare41/assets/131438655/e5aaf91f-827f-4e23-bed8-32d4161b8a2d)
 
 In the text field, enter the **default key** name.
 
