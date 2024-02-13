@@ -31,7 +31,7 @@ In some cases, certain node- or relationship-types may not have keys defined, it
 
 If the key's property name is the same for all node types or relationship types, you can efficiently establish default keys for them in the [Default Keys](./Mapping#default-keys) panel. This way, you won't need to individually set each key for every node or relationship type through the [Properties](./Mapping#entity-properties) panel.
 
-![image36](https://github.com/circles-arrows/compare41/assets/121929116/56d2939c-bfc1-44d6-86df-1929f623a4c4)
+![Properties SetAsKey](https://github.com/circles-arrows/compare41/assets/131438655/73c706ef-5096-4695-afaa-9404ed160d28)
 
 You have the flexibility to mix both keys defined in the Default Keys panel and those set in the Properties panel.
 
@@ -41,11 +41,11 @@ If you are wondering why some keys are not applied as **default keys** on **enti
 
 For example, we want to have **default keys** for **entities** that have the 2 properties: **`title`** and **`released`** both set as 2 separate **default keys**. When we add the composite key **`title+released`** as an additional, 3rd **default key**, it has no effect because there is already a **`title`** default key in the default key-list higher in ranking of the list.
 
-![image8](https://github.com/circles-arrows/compare41/assets/121929116/024f8872-4b56-4e59-96f6-6c1818d6e06d)
+![KeysNotWorking](https://github.com/circles-arrows/compare41/assets/131438655/58735b5c-c631-4e2d-b736-a42863ef25ca)
 
 By removing the **`title`** from the **Default Keys** list, the composite **`title+released`** default key will take effect.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/f857c323-dd1b-4332-8fc1-a85522258322)
+![KeysNotWorkingRemovingTop](https://github.com/circles-arrows/compare41/assets/131438655/0091d481-15e0-4118-8f2b-bf78d20cece5)
 
 &nbsp;
 <div align="center">
