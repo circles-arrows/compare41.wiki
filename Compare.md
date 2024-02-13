@@ -28,13 +28,13 @@ You can also add individual items to sync. See [Adding items to sync](#adding-it
 
 The **Items** panel displays the items of the selected **entity** in the statistics panel.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/f7272710-f8b3-43ef-9f2f-c835759480f4)
+![Items](https://github.com/circles-arrows/compare41/assets/131438655/fd7eb9dd-c588-4d73-a48c-7d10381155c7)
 
 ### Adding Items to Sync
 
 To add individual items in the sync queue, select them in the Items panel, right-click, and select **Add to Sync**.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/74ec3a00-0471-4eff-89a5-a6d8e6722ccc)
+![AddToSyncFromItems](https://github.com/circles-arrows/compare41/assets/131438655/6bce6c3b-0ced-4146-8c09-4ef368ed4a21)
 
 Click the **Sync Preview** button to view the synchronization queue and then customize the subgraph to synchronize.
 
@@ -42,11 +42,11 @@ Click the **Sync Preview** button to view the synchronization queue and then cus
 
 The **Properties** panel displays the properties of the selected item.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/cd044262-459d-4a09-9ade-6d92c4c280a6)
+![ItemsProperty](https://github.com/circles-arrows/compare41/assets/131438655/abc219b9-08fe-4fdf-bcc8-356b42d682fb)
 
 Click the ![image](https://github.com/circles-arrows/compare41/assets/121929116/db3bfe42-386c-4262-964f-23aeac4350eb) button to show the **Property Details** dialog.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/1d07c918-1aa9-4daf-a7cf-ba7b3e99be02)
+![PropertyDetailsButton](https://github.com/circles-arrows/compare41/assets/131438655/023c6475-9338-4819-be6f-a791241acb95)
 
 ## Property Details
 
