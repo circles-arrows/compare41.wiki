@@ -48,7 +48,7 @@ The **Generate Preview** button checks for potential syncing issues and creates 
 
 The **Script Preview** panel will then appear displaying the synchronization scripts.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/c516341c-3057-4b3a-b9f0-38d8564053c5)
+![Script Preview](https://github.com/circles-arrows/compare41/assets/131438655/8da8423d-ffce-4eff-a761-1dd934a91f28)
 
 ## Sync Issues
 
@@ -56,7 +56,7 @@ Sync issues can appear when generating scripts or during syncing.
 
 To display information about issues, click on an item in the **Items to sync** panel with an issue indicator message. A new panel for Sync Issues will appear displaying the issue message.
 
-![image](https://github.com/circles-arrows/compare41/assets/121929116/e27bd12d-3cdc-48cf-8f3b-cd8183985438)
+![Sync Issues](https://github.com/circles-arrows/compare41/assets/131438655/b6165a92-7c82-4199-b66d-3f5b519fb664)
 
 If issues are detected during syncing, the sync issues option dialog will prompt with options to proceed.
 
