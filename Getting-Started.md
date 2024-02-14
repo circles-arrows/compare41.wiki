@@ -1,16 +1,16 @@
 ## Creating Account
 
-### [Register](https://www.circlesarrows.com/signup) an account using our website.
+[Register](https://www.circlesarrows.com) an account using our website.
 
-![Signup](https://github.com/circles-arrows/compare41/assets/121929116/2d28fbb6-d049-4ed6-bfe4-057369248bfd)
+![Home](https://github.com/circles-arrows/compare41/assets/131438655/ff2bb97c-22c0-4397-a9cc-5d1b9eff641e)
 
-### [Purchase](https://www.circlesarrows.com/purchase) a plan.
+[Purchase](https://www.circlesarrows.com/buy-compare41-for-neo4j) a plan.
 
-![PurchasePlan](https://github.com/circles-arrows/compare41/assets/121929116/83c72b85-b50a-4a6b-87ed-a7c62f4e4e0a)
+![Purchase](https://github.com/circles-arrows/compare41/assets/131438655/6e7d3a61-547b-4436-83e9-7ec42430a7a0)
 
-### [Download](https://www.circlesarrows.com/download) the installer.
+[Download](https://www.circlesarrows.com/download) the installer.
 
-![Download](https://github.com/circles-arrows/compare41/assets/121929116/4e3ae245-973c-4c7a-ac01-8902f932c7fb)
+![Download](https://github.com/circles-arrows/compare41/assets/131438655/2d44a6af-9328-47ad-a935-a48202292287)
 
 &nbsp;
 
@@ -20,11 +20,11 @@ Setup and restore the databases that you want to compare.
 
 > 📝 **Note:** If you are using Neo4j, you need to install the APOC plugin. See [APOC Installation](https://neo4j.com/docs/apoc/current/installation/).
 
-### Install Compare41
+Install Compare41
 
 ![Install](https://github.com/circles-arrows/compare41/assets/121929116/f97d7614-084e-4747-9cba-93f30d38fb90)
 
-### Login using an account
+Login using an account
 
 ![UseAnotherLicense](https://github.com/circles-arrows/compare41/assets/121929116/b84fd582-e8ca-47e2-8355-d51320d6a405)
 
