@@ -1,6 +1,6 @@
 # Projects
 
-Opening Compare41 shows the project window dialog. Any existing projects will be displayed under recent projects.
+Opening **Compare41** shows the project window dialog. Any existing projects will be displayed under recent projects.
 
 ![Recent Projects](https://github.com/circles-arrows/compare41/assets/131438655/a90a7887-c21d-4cac-89a9-20be7f2ce6b0)
 
