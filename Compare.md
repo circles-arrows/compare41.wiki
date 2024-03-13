@@ -148,22 +148,6 @@ The **View As** dropdown menu is used to select a perspective or interpretation 
 
 _Default view type *_
 
-## Load Saved Selection
-
-Load previously saved selection instead of adding items manually.
-
-Click the dropdown button beside the **Sync Preview** button, and click **Load saved selection**.
-
-> ℹ️ For information on how to save selections, see [Save Selection](./Sync#save-selection).
-
-![image](https://github.com/circles-arrows/compare41/assets/121929116/b2107b2f-71a4-405d-8fd4-44859670171f)
-
-![image](https://github.com/circles-arrows/compare41/assets/121929116/91c60666-e221-4938-bbd0-5d629c6e16fb)
-
-Select a saved selection to load. You will then automatically be taken to the **Sync** tab.
-
-![image](https://github.com/circles-arrows/compare41/assets/121929116/90805f62-c5a3-416b-8b92-d5b305abca4c)
-
 
 &nbsp;
 <div align="center">
