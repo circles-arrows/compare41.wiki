@@ -42,6 +42,20 @@ Save the selection of the items to be synced, including their selected **propert
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/1cf74312-080c-4815-b723-12e41102ed00)
 
+
+## Load Selection
+
+Load previously saved selection instead of adding items manually.
+
+Click the button **Load selection**.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/2b2f7593-e5f1-417f-ab31-0b4a452f7a7c)
+
+Select a saved selection to load.
+
+![image](https://github.com/circles-arrows/compare41/assets/121929116/90805f62-c5a3-416b-8b92-d5b305abca4c)
+
+
 ## Generate Preview
 
 The **Generate Preview** button checks for potential syncing issues and creates the synchronization scripts. 
