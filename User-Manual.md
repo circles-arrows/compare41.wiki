@@ -11,9 +11,28 @@ Opening **Compare41** shows the project window dialog. Any existing projects wil
 &nbsp;
 ## Project Settings
 
-The Project Settings panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
+The **Project Settings** panel configures the connection settings for the databases you want to compare and sets the name and description of the project. For simplicity, it’s recommended to give a unique name for each project.
 
-![Project Settings](https://github.com/circles-arrows/compare41/assets/131438655/e31f52e9-89f5-4cde-960a-306dbef8910b)
+![Project Settings](https://github.com/circles-arrows/compare41/assets/121929116/65fc541a-c1ac-4a7c-80ab-ff8fcd85f1e6)
+
+&nbsp;
+
+### DBMS
+
+You can select either **Neo4j** or **Memgraph** database.
+
+> :memo: **Important:** 
+> 
+> When using **Neo4j**, you must install **APOC** plugin and allow it in the settings. 
+> `dbms.security.procedures.unrestricted=jwt.security.*,apoc.*`
+> 
+> When using **Memgraph**, you must edit config file **memgraph.conf** and enable this settings. 
+> `--storage-enable-schema-metadata=true`
+>
+> For larger **Memgraph** database, you must enable the settings below:
+>
+>      --storage-gc-cycle-sec=5
+>      --query-execution-timeout-sec=600
 
 &nbsp;
 ### Routing Options
