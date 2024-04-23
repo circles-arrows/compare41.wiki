@@ -31,7 +31,7 @@ An example given below shows that in the **`Movie`** entity, the **`title`** pro
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/8f979b48-9104-4065-9c6a-6723111e3748)
 
 > 💡**Tip:** By including surrogate keys, like a **`uuID`** across your entities (nodes & relationships) in your database and setting those as default-keys in Compare41, you can avoid the need to set keys per entity manually. When setting default keys, you can prioritize them (rank from top to bottom in the list).
-
+>
 > ℹ️ To learn more about how to set up keys, see [Keys](./Additional-Topics#Keys).
 
 &nbsp;
