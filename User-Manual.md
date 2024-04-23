@@ -75,9 +75,11 @@ Additionally, you have the option to provide a list of IP addresses for routing 
 **Neo4j**/**Memgraph** server credentials.
 
 &nbsp;
-> ℹ️  For more details, see **Neo4j** documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
+> ℹ️  For more details:
 >
-> ℹ️ For more details, see **Memgraph** documentation about [Install Memgraph Lab and connect to a database](https://memgraph.com/docs/data-visualization/install-and-connect).
+> See **Neo4j** documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
+>
+> See **Memgraph** documentation about [Install Memgraph Lab and connect to a database](https://memgraph.com/docs/data-visualization/install-and-connect).
 
 &nbsp;
 
