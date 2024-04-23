@@ -21,18 +21,20 @@ The **Project Settings** panel configures the connection settings for the databa
 
 You can select either **Neo4j** or **Memgraph** database.
 
-> :memo: **Important:** 
+> ❗ **Important:** 
 > 
-> When using **Neo4j**, you must install **APOC** plugin and allow it in the settings. 
+> When using **Neo4j**, you must install **APOC** plugin and apply the settings below: 
+>
 > `dbms.security.procedures.unrestricted=jwt.security.*,apoc.*`
 > 
-> When using **Memgraph**, you must edit config file **memgraph.conf** and enable this settings. 
+> When using **Memgraph**, you must edit config file **memgraph.conf** and enable the settings below: 
+>
 > `--storage-enable-schema-metadata=true`
 >
 > For larger **Memgraph** database, you must enable the settings below:
 >
->      --storage-gc-cycle-sec=5
->      --query-execution-timeout-sec=600
+> `--storage-gc-cycle-sec=5`
+> <br />`--query-execution-timeout-sec=600`
 
 &nbsp;
 ### Routing Options
@@ -74,7 +76,7 @@ Additionally, you have the option to provide a list of IP addresses for routing 
 
 &nbsp;
 > ℹ️  For more details, see **Neo4j** documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
-
+>
 > ℹ️ For more details, see **Memgraph** documentation about [Install Memgraph Lab and connect to a database](https://memgraph.com/docs/data-visualization/install-and-connect).
 
 &nbsp;
