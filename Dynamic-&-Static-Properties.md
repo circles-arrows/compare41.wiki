@@ -14,7 +14,8 @@ To revert properties to static status, go to the **Dynamic Properties** panel, s
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/ab28632a-edc9-4b53-959b-374433aae90d)
 
-> 📝 **Note:** The properties converted from dynamic to static will not be mapped. See [Mapped Entities](./Mapping#mapped-entities).
+> [!Note]
+> The properties converted from dynamic to static will not be mapped. See [Mapped Entities](./Mapping#mapped-entities).
 
 By setting the default Property Mode to Dynamic for an entity, any newly added properties for that entity will also be Dynamic, and vice versa.
 
