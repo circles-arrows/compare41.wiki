@@ -10,7 +10,8 @@ In the given model, every node type has a **`uuid`** field, serving as the ident
 
 ![image30](https://github.com/circles-arrows/compare41/assets/121929116/6af4eb82-3f24-4c59-b2ba-d513991312c0)
 
-> 📝 **Note:** Keys are case-sensitive.
+> [!Important]
+> Keys are case-sensitive.
 
 Expand the dropdown. Choose either the Node- or Relationship-entities type you want to define a **default key** field for.
 
@@ -30,7 +31,8 @@ An example given below shows that in the **`Movie`** entity, the **`title`** pro
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/8f979b48-9104-4065-9c6a-6723111e3748)
 
-> 💡**Tip:** By including surrogate keys, like a **`uuID`** across your entities (nodes & relationships) in your database and setting those as default-keys in Compare41, you can avoid the need to set keys per entity manually. When setting default keys, you can prioritize them (rank from top to bottom in the list).
+> [!NOTE]
+> By including surrogate keys, like a **`uuID`** across your entities (nodes & relationships) in your database and setting those as default-keys in Compare41, you can avoid the need to set keys per entity manually. When setting default keys, you can prioritize them (rank from top to bottom in the list).
 >
 > ℹ️ To learn more about how to set up keys, see [Keys](./Additional-Topics#Keys).
 
@@ -41,7 +43,8 @@ An example given below shows that in the **`Movie`** entity, the **`title`** pro
 The **Exclude Label** panel is for ignoring labels for mapping and comparison. When a label is excluded is it not used to differentiate one entity (type) from another.
 &nbsp;
 
-> 📝 **Note:** Labels are case-sensitive.
+> [!Important]
+> Labels are case-sensitive.
 
 In the text field, enter the label name you wish to exclude. You can use a wildcard (*) to exclude multiple labels at once. See using [wildcards](./Labels#using-wildcards-).
 
@@ -49,7 +52,8 @@ In the text field, enter the label name you wish to exclude. You can use a wildc
 
 Default labels such as **`_Bloom_Perspective_`**, **`FunctionalId`** and **`RefactorVersion`** are set initially for **Neo4j** and **Blueprint41** and can be removed from the list if not needed.
 
-> ℹ️ To learn more about excluding labels, see [Labels](./Labels).
+> [!Note]
+> To learn more about excluding labels, see [Labels](./Labels).
 
 &nbsp;
 
@@ -75,7 +79,8 @@ An icon of a key might show up next to the status of an **entity**. This is comm
 
 This means that a unique identifier for that entity is missing. This can be fixed by adding keys for those entities manually.
 
-> ℹ️ To learn about adding keys, see [Keys](./Additional-Topics#Keys).
+> [!Note]
+> To learn about adding keys, see [Keys](./Additional-Topics#Keys).
 
 If keys are set properly for all **entities** that are in scope of your compare, there should no longer be missing key icons visible.
 
@@ -170,7 +175,8 @@ Click the ⚙️ icon if you wish to change the default **Property Mode**.
 
 ![image](https://github.com/circles-arrows/compare41/assets/121929116/1dc9be1c-9304-49a4-a481-a92c66da7ffd)
 
-> ℹ️ To learn more about property mode, see [Dynamic/Static Properties](./Dynamic-&-Static-Properties).
+> [!Note]
+> To learn more about property mode, see [Dynamic/Static Properties](./Dynamic-&-Static-Properties).
 
 &nbsp;
 
