@@ -20,8 +20,10 @@ In the **Add to Queue** dialog, you can select the options used during the sync.
 
 ![AddToSync](https://github.com/circles-arrows/compare41/assets/121929116/bae4b7de-f27d-4e78-9b4b-dcf540098ebf)
 
-> ℹ️ To learn more about sync options, see [Sync Options](./Sync-Options).
+> [!Note]
+> To learn more about sync options, see [Sync Options](./Sync-Options).
 
+> [!Tip]
 You can also add individual items to sync. See [Adding items to sync](#adding-items-to-sync).
 
 ## Items
