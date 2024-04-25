@@ -4,7 +4,8 @@ A **Label** is a name or identifier to a Node or a Relationship. Labels group si
 
 Excluding labels will sometimes result in grouping entities together that have the same labels left (after the exclusion of one or more labels).
 
-> 📝 **Note:** Labels are case-sensitive.
+> [!Note]
+> Labels are case-sensitive.
 
 For example, we have an **entity** that has two labels **`(OS, Software)`** and another entity with only a label **`Software`**.
 
