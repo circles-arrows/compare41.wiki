@@ -2,19 +2,21 @@
 
 A Key is a unique identifier for an **Entity**, that can be either a **Node Type** or a Relationship Type.
 
-
-> 📝 **Note:** Keys are case-sensitive.
+> [!Note]
+> Keys are case-sensitive.
 
 ## Natural Keys
 Natural keys are meaningful values in your actual data that uniquely identify a node, such as a person's name or social security number.
 
-> 📝 **Note:** Natural keys are not auto-generated and often are composed of multiple fields. Field names are usually not shared between entity types, although this is not always the case.
+> [!Note]
+> Natural keys are not auto-generated and often are composed of multiple fields. Field names are usually not shared between entity types, although this is not always the case.
 
 
 ## Surrogate Keys
 A surrogate key is an added attribute that does not exist in the real world to uniquely identify a node.
 
-> 📝 **Note:** Surrogate keys are auto-generated values like guid or typically auto-incremented id (functional keys) and often use the same field name for all entity types (e.g. guid, id, uuid).
+> [!Note]
+> Surrogate keys are auto-generated values like guid or typically auto-incremented id (functional keys) and often use the same field name for all entity types (e.g. guid, id, uuid).
 
 
 ## Composite Keys
