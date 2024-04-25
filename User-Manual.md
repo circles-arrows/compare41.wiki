@@ -21,7 +21,7 @@ The **Project Settings** panel configures the connection settings for the databa
 
 You can select either **Neo4j** or **Memgraph** database.
 
-> ❗ **Important:** 
+> [!IMPORTANT]
 > 
 > When using **Neo4j**, you must install **APOC** plugin and apply the settings below: 
 >
@@ -47,7 +47,8 @@ The Routing connection is used when the database server operates within a cluste
 #### Point To Point
 The Point to Point connection exclusively links to the specified server IP and does not route to any other destination. All queries conducted through this protocol are directed solely to this particular machine, encompassing both read and write queries.
 
-> :memo: **Important:** When you're synchronizing a database with triggers and it's part of a cluster, it's crucial to select the specific database that functions as the leader within the cluster. Select the "Routing" option to ensure the synchronization process operates smoothly. This step is particularly important for maintaining consistency and proper functionality in a clustered database environment with triggers.
+> [!IMPORTANT]
+> When you're synchronizing a database with triggers and it's part of a cluster, it's crucial to select the specific database that functions as the leader within the cluster. Select the "Routing" option to ensure the synchronization process operates smoothly. This step is particularly important for maintaining consistency and proper functionality in a clustered database environment with triggers.
 
 &nbsp;
 
@@ -75,7 +76,7 @@ Additionally, you have the option to provide a list of IP addresses for routing 
 **Neo4j**/**Memgraph** server credentials.
 
 &nbsp;
-> ℹ️  For more details:
+> [!NOTE]
 >
 > See **Neo4j** documentation about [Connect to a Neo4j DBMS](https://neo4j.com/docs/browser-manual/current/operations/dbms-connection/).
 >
@@ -114,7 +115,8 @@ To check the account license details, click on the Info option in the profile me
 ![image65](https://github.com/circles-arrows/compare41/assets/121929116/b60324c1-b8e4-4fcb-bac7-c62fe3aa52b9)
 
 &nbsp;
-> ℹ️  For more information about getting a license, see [Creating Account](./getting-started#creating-account).
+> [!TIP]
+> For more information about getting a license, see [Creating Account](./getting-started#creating-account).
 
 &nbsp;
 
