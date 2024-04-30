@@ -49,6 +49,12 @@ By removing the **`title`** from the **Default Keys** list, the composite **`tit
 
 ![KeysNotWorkingRemovingTop](https://github.com/circles-arrows/compare41/assets/131438655/0091d481-15e0-4118-8f2b-bf78d20cece5)
 
+## Keys not configured correctly
+
+Another reason keys might not be working as expected is due to misconfiguration or the absence of unique or distinct values. When keys are configured incorrectly and do not possess unique values, the system may fail to recognize them properly. This issue becomes evident during the scanning phase, where an error message will typically indicate the problem.
+
+To address this, ensure that each key is configured correctly and that it represents a distinct value within the dataset. Verify that the keys you're using are unique identifiers for the entities they are meant to represent. If necessary, revise the key configuration to ensure uniqueness and accuracy, which will enable smoother processing and accurate results during data comparison and analysis.
+
 &nbsp;
 <div align="center">
   <h4><a href="./Sync">Sync</a> : Previous
